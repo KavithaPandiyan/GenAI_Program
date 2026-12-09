@@ -44,6 +44,11 @@ NOW = datetime.now()                         # taken once, at run time
 TODAY = NOW.strftime("%Y-%m-%d")             # e.g. 2026-12-08
 TIMESTAMP = NOW.strftime("%Y-%m-%d %H:%M:%S")
 
+# Did you turn OFF Excel's Start screen (File > Options > General)?
+#   True  -> Excel opens straight to a blank sheet, no key press needed
+#   False -> the bot presses Esc to leave the Start screen
+EXCEL_START_SCREEN_OFF = True
+
 OUTPUT_DIR = Path(__file__).parent           # save next to this script
 EXCEL_FILE = OUTPUT_DIR / f"daily_report_{TODAY}.xlsx"
 SCREENSHOT_FILE = OUTPUT_DIR / f"daily_report_{TODAY}.png"
@@ -60,7 +65,9 @@ def stop(message):
 
 # Rules for recognising each window by its title bar text
 IS_CHROME = lambda t: t.endswith("Google Chrome")
-IS_EXCEL = lambda t: t.endswith("Excel") and "Visual Studio Code" not in t
+# A real workbook window is titled like "Book1 - Excel" (Excel's loading
+# splash has no " - " part, so it is not mistaken for the workbook).
+IS_EXCEL = lambda t: t.endswith(" - Excel") and "Visual Studio Code" not in t
 IS_SAVE_AS = lambda t: t.startswith("Save As")
 
 
@@ -112,6 +119,20 @@ def wait_for_file(path, timeout=15):
             return True
         time.sleep(0.5)
     return False
+
+
+def put_value(text):
+    """
+    Put one value in the current cell.
+    - Normal letters and numbers are TYPED, so you see them appear.
+    - Text with symbols pyautogui can't type (like the ₹ sign) is PASTED,
+      then Esc clears Excel's "marching ants" so the next key works normally.
+    """
+    if text.isascii():
+        pyautogui.write(text, interval=0.03)
+    else:
+        paste_text(text)
+        pyautogui.press("esc")
 
 
 def paste_text(text):
@@ -190,25 +211,27 @@ def fetch_stock():
 # ---------------------------------------------------------------------
 def fill_excel(stock_data, comment):
     print("2/4 Opening Excel...")
-    open_app("excel", IS_EXCEL, "Excel", timeout=40, settle=4)   # Excel is slow
+    open_app("excel", IS_EXCEL, "Excel", timeout=40, settle=6)   # Excel is slow
 
-    # If Excel shows its Start screen, Esc opens a blank workbook.
-    # If it already shows a blank workbook, Esc does nothing harmful.
-    pyautogui.press("esc")
-    time.sleep(2)
-    wait_for_window(IS_EXCEL, "Excel", 15)   # make sure Excel has focus again
+    if not EXCEL_START_SCREEN_OFF:
+        pyautogui.press("esc")              # leave the Start screen -> blank workbook
+        time.sleep(3)
+    wait_for_window(IS_EXCEL, "Excel", 15)  # make sure Excel has focus
     pyautogui.hotkey("ctrl", "home")         # go to cell A1
 
-    # Header row, then the data row. Tab = next cell, Enter = next row.
-    # The ' before the timestamp keeps it as text, exactly as generated.
+    # Header row, then the data row.
     rows = [
         ["Date & Time", "Stock", "Price (Change)", "Comment"],
-        ["'" + TIMESTAMP, STOCK_CODE, stock_data, comment],
+        [TIMESTAMP, STOCK_CODE, stock_data, comment],
     ]
+    # Type the cells like a person: Tab = next cell. At the end of a row,
+    # Home goes back to column A and Down moves to the next row.
     for row in rows:
-        for i, value in enumerate(row):
-            paste_text(value)
-            pyautogui.press("tab" if i < len(row) - 1 else "enter")
+        for value in row:
+            put_value(value)
+            pyautogui.press("tab")
+        pyautogui.press("home")
+        pyautogui.press("down")
 
     # Make columns wide enough to read: select all, then Alt+H, O, I (AutoFit)
     pyautogui.hotkey("ctrl", "a")
