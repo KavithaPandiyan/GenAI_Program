@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+langchain-core
+langchain-community
+langchain-openai
+langchain-text-splitters
+pypdf
+faiss-cpu
+rank_bm25
+flashrank
+# flashrank uses Tokenizer.enable_truncation(), which tokenizers 1.0 removed
+tokenizers<1.0

@@ -1,0 +1,30 @@
+services:
+  backend:
+    build: ./backend
+    image: spotify-rag-backend:1.0
+    container_name: spotify-rag-api
+    env_file: .env                      # shared .env in the project root (OPENAI_API_KEY ...)
+    ports:
+      - "8000:8000"                     # API + Swagger docs at http://localhost:8000/docs
+    volumes:
+      - rag_data:/app/data              # uploaded PDFs survive restarts
+      - rag_index:/app/vectorstore      # saved FAISS index + settings survive restarts
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    image: spotify-rag-frontend:1.0
+    container_name: spotify-rag-ui
+    env_file: .env                      # same shared .env
+    environment:
+      - API_URL=http://backend:8000     # overrides API_URL from .env: containers find each other by service name
+    ports:
+      - "8501:8501"
+    depends_on:
+      backend:
+        condition: service_healthy      # start the UI only when the API is ready
+    restart: unless-stopped
+
+volumes:
+  rag_data:
+  rag_index:
