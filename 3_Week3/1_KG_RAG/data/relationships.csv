@@ -1,0 +1,374 @@
+﻿scheme,relationship,target_type,target
+Distribution of Certified Seeds of maize,APPLY_AT,Office,Assistant Agricultural officer
+Distribution of Certified Seeds of maize,APPLY_AT,Office,Assistant Director of Agriculture
+Distribution of Certified Seeds of maize,APPLY_AT,Office,Deputy Agricultural Officer
+Distribution of Certified Seeds of maize,APPLY_AT,Office,Joint Director of Agriculture
+Distribution of Certified Seeds of maize,COVERS_CROP,Crop,Maize
+Distribution of Certified Seeds of maize,FOR_BENEFICIARY,Beneficiary,Farmers
+Distribution of Certified Seeds of maize,FUNDED_BY,Funding,State
+Distribution of Certified Seeds of maize,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Distribution of Certified Seeds of maize,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Distribution of Certified Seeds of maize,PROVIDES_ITEM,Item,Certified seeds
+Distribution of Certified seeds - Oil Seeds,APPLY_AT,Office,Assistant Agricultural officer
+Distribution of Certified seeds - Oil Seeds,APPLY_AT,Office,Assistant Director of Agriculture
+Distribution of Certified seeds - Oil Seeds,APPLY_AT,Office,Deputy Agricultural Officer
+Distribution of Certified seeds - Oil Seeds,APPLY_AT,Office,Joint Director of Agriculture
+Distribution of Certified seeds - Oil Seeds,COVERS_CROP,Crop,Oilseeds
+Distribution of Certified seeds - Oil Seeds,FOR_BENEFICIARY,Beneficiary,Farmers
+Distribution of Certified seeds - Oil Seeds,FUNDED_BY,Funding,State
+Distribution of Certified seeds - Oil Seeds,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Distribution of Certified seeds - Oil Seeds,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Distribution of Certified seeds - Oil Seeds,PROVIDES_ITEM,Item,Certified seeds
+Distribution of Gypsum,APPLY_AT,Office,Assistant Agricultural officer
+Distribution of Gypsum,APPLY_AT,Office,Assistant Director of Agriculture
+Distribution of Gypsum,APPLY_AT,Office,Deputy Agricultural Officer
+Distribution of Gypsum,APPLY_AT,Office,Joint Director of Agriculture
+Distribution of Gypsum,COVERS_CROP,Crop,Pulses
+Distribution of Gypsum,FOR_BENEFICIARY,Beneficiary,Farmers
+Distribution of Gypsum,FUNDED_BY,Funding,State
+Distribution of Gypsum,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Distribution of Gypsum,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Distribution of Gypsum,PROVIDES_ITEM,Item,Gypsum
+Distribution of Gypsum - Oil Seeds,APPLY_AT,Office,Agricultural Officer
+Distribution of Gypsum - Oil Seeds,APPLY_AT,Office,Assistant Agricultural officer
+Distribution of Gypsum - Oil Seeds,APPLY_AT,Office,Assistant Director of Agriculture
+Distribution of Gypsum - Oil Seeds,APPLY_AT,Office,Deputy Agricultural Officer
+Distribution of Gypsum - Oil Seeds,APPLY_AT,Office,Joint Director of Agriculture
+Distribution of Gypsum - Oil Seeds,FOR_BENEFICIARY,Beneficiary,Farmers
+Distribution of Gypsum - Oil Seeds,FUNDED_BY,Funding,State
+Distribution of Gypsum - Oil Seeds,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Distribution of Gypsum - Oil Seeds,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Distribution of Gypsum - Oil Seeds,PROVIDES_ITEM,Item,Gypsum
+Distribution of Minikits at free of cost,APPLY_AT,Office,Assistant Agricultural officer
+Distribution of Minikits at free of cost,APPLY_AT,Office,Assistant Director of Agriculture
+Distribution of Minikits at free of cost,APPLY_AT,Office,Deputy Agricultural Officer
+Distribution of Minikits at free of cost,APPLY_AT,Office,Joint Director of Agriculture
+Distribution of Minikits at free of cost,COVERS_CROP,Crop,Maize
+Distribution of Minikits at free of cost,FOR_BENEFICIARY,Beneficiary,Farmers
+Distribution of Minikits at free of cost,FUNDED_BY,Funding,State
+Distribution of Minikits at free of cost,HAS_BENEFIT_TYPE,BenefitType,Free distribution
+Distribution of Minikits at free of cost,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Distribution of Minikits at free of cost,PROVIDES_ITEM,Item,Minikits
+Distribution of Nuclear Poly Hedrosis Virus,APPLY_AT,Office,Assistant Agricultural officer
+Distribution of Nuclear Poly Hedrosis Virus,APPLY_AT,Office,Assistant Director of Agriculture
+Distribution of Nuclear Poly Hedrosis Virus,APPLY_AT,Office,Deputy Agricultural Officer
+Distribution of Nuclear Poly Hedrosis Virus,APPLY_AT,Office,Joint Director of Agriculture
+Distribution of Nuclear Poly Hedrosis Virus,COVERS_CROP,Crop,Pulses
+Distribution of Nuclear Poly Hedrosis Virus,FOR_BENEFICIARY,Beneficiary,Farmers
+Distribution of Nuclear Poly Hedrosis Virus,FUNDED_BY,Funding,State
+Distribution of Nuclear Poly Hedrosis Virus,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Distribution of Nuclear Poly Hedrosis Virus,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Distribution of Nuclear Poly Hedrosis Virus,PROVIDES_ITEM,Item,Nuclear Poly Hedrosis Virus
+Distribution of Rhizobium,APPLY_AT,Office,Assistant Agricultural officer
+Distribution of Rhizobium,APPLY_AT,Office,Assistant Director of Agriculture
+Distribution of Rhizobium,APPLY_AT,Office,Deputy Agricultural Officer
+Distribution of Rhizobium,APPLY_AT,Office,Joint Director of Agriculture
+Distribution of Rhizobium,COVERS_CROP,Crop,Pulses
+Distribution of Rhizobium,FOR_BENEFICIARY,Beneficiary,Farmers
+Distribution of Rhizobium,FUNDED_BY,Funding,State
+Distribution of Rhizobium,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Distribution of Rhizobium,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Distribution of Rhizobium,PROVIDES_ITEM,Item,Rhizobium
+Distribution of Rhizobium Packets - Oilseeds,APPLY_AT,Office,Assistant Agricultural officer
+Distribution of Rhizobium Packets - Oilseeds,APPLY_AT,Office,Assistant Director of Agriculture
+Distribution of Rhizobium Packets - Oilseeds,APPLY_AT,Office,Deputy Agricultural Officer
+Distribution of Rhizobium Packets - Oilseeds,APPLY_AT,Office,Joint Director of Agriculture
+Distribution of Rhizobium Packets - Oilseeds,COVERS_CROP,Crop,Oilseeds
+Distribution of Rhizobium Packets - Oilseeds,FOR_BENEFICIARY,Beneficiary,Farmers
+Distribution of Rhizobium Packets - Oilseeds,FUNDED_BY,Funding,State
+Distribution of Rhizobium Packets - Oilseeds,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Distribution of Rhizobium Packets - Oilseeds,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Distribution of Rhizobium Packets - Oilseeds,PROVIDES_ITEM,Item,Rhizobium Packets
+Distribution of Soil Health card,FOR_BENEFICIARY,Beneficiary,Farmers
+Distribution of Soil Health card,FUNDED_BY,Funding,State
+Distribution of Soil Health card,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Distribution of Soil Health card,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Distribution of manually operated Plant Protection Equipment,APPLY_AT,Office,Assistant Agricultural officer
+Distribution of manually operated Plant Protection Equipment,APPLY_AT,Office,Assistant Director of Agriculture
+Distribution of manually operated Plant Protection Equipment,APPLY_AT,Office,Deputy Agricultural Officer
+Distribution of manually operated Plant Protection Equipment,APPLY_AT,Office,Joint Director of Agriculture
+Distribution of manually operated Plant Protection Equipment,COVERS_CROP,Crop,Pulses
+Distribution of manually operated Plant Protection Equipment,FOR_BENEFICIARY,Beneficiary,Farmers
+Distribution of manually operated Plant Protection Equipment,FUNDED_BY,Funding,State
+Distribution of manually operated Plant Protection Equipment,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Distribution of manually operated Plant Protection Equipment,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Distribution of manually operated Plant Protection Equipment,PROVIDES_ITEM,Item,Manually operated Plant Protection Equipment
+Farm Production System and micro enterprises - Sponsored By State Govt,APPLY_AT,Office,"Project Officer /Joint Director of Agriculture , DWDA, (PIA) at District level"
+Farm Production System and micro enterprises - Sponsored By State Govt,FOR_BENEFICIARY,Beneficiary,Farmers
+Farm Production System and micro enterprises - Sponsored By State Govt,FUNDED_BY,Funding,State
+Farm Production System and micro enterprises - Sponsored By State Govt,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Farm Production System and micro enterprises - Sponsored By State Govt,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Farmers Interest Group (FIG),APPLY_AT,Office,Assistant Agricultural officer
+Farmers Interest Group (FIG),APPLY_AT,Office,Assistant Director of Agriculture
+Farmers Interest Group (FIG),APPLY_AT,Office,Deputy Agricultural Officer
+Farmers Interest Group (FIG),APPLY_AT,Office,Joint Director of Agriculture
+Farmers Interest Group (FIG),FOR_BENEFICIARY,Beneficiary,Farmers
+Farmers Interest Group (FIG),FUNDED_BY,Funding,State
+Farmers Interest Group (FIG),HAS_BENEFIT_TYPE,BenefitType,Other
+Farmers Interest Group (FIG),OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Farmers Training,APPLY_AT,Office,Assistant Agricultural officer
+Farmers Training,APPLY_AT,Office,Assistant Director of Agriculture
+Farmers Training,APPLY_AT,Office,Deputy Agricultural Officer
+Farmers Training,APPLY_AT,Office,Joint Director of Agriculture
+Farmers Training,FOR_BENEFICIARY,Beneficiary,Farmers
+Farmers Training,FUNDED_BY,Funding,State
+Farmers Training,HAS_BENEFIT_TYPE,BenefitType,Other
+Farmers Training,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Generator subsidy,FOR_BENEFICIARY,Beneficiary,Manufacturers
+Generator subsidy,FUNDED_BY,Funding,State
+Generator subsidy,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Generator subsidy,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Infrastructure subsidy for Privately Developed Industrial Estates.,FOR_BENEFICIARY,Beneficiary,Farmers
+Infrastructure subsidy for Privately Developed Industrial Estates.,FUNDED_BY,Funding,State
+Infrastructure subsidy for Privately Developed Industrial Estates.,HAS_BENEFIT_TYPE,BenefitType,Other
+Infrastructure subsidy for Privately Developed Industrial Estates.,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Integrated Pest Management Demonstration cum Training,APPLY_AT,Office,Agricultural Officer
+Integrated Pest Management Demonstration cum Training,APPLY_AT,Office,Assistant Agricultural officer
+Integrated Pest Management Demonstration cum Training,APPLY_AT,Office,Assistant Director of Agriculture
+Integrated Pest Management Demonstration cum Training,APPLY_AT,Office,Deputy Agricultural Officer
+Integrated Pest Management Demonstration cum Training,APPLY_AT,Office,Joint Director of Agriculture
+Integrated Pest Management Demonstration cum Training,FOR_BENEFICIARY,Beneficiary,Farmers
+Integrated Pest Management Demonstration cum Training,FUNDED_BY,Funding,State
+Integrated Pest Management Demonstration cum Training,HAS_BENEFIT_TYPE,BenefitType,Other
+Integrated Pest Management Demonstration cum Training,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Livelihood activities for asset less persons - Sponsored By State Govt,APPLY_AT,Office,"Project Officer /Joint Director of Agriculture , DWDA, (PIA) at District level"
+Livelihood activities for asset less persons - Sponsored By State Govt,FOR_BENEFICIARY,Beneficiary,Farmers
+Livelihood activities for asset less persons - Sponsored By State Govt,FUNDED_BY,Funding,State
+Livelihood activities for asset less persons - Sponsored By State Govt,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Livelihood activities for asset less persons - Sponsored By State Govt,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Livelihood activities for asset less persons-2012,FOR_BENEFICIARY,Beneficiary,Farmers
+Livelihood activities for asset less persons-2012,FUNDED_BY,Funding,State
+Livelihood activities for asset less persons-2012,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Livelihood activities for asset less persons-2012,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Low Tension power tariff subsidy,FOR_BENEFICIARY,Beneficiary,Manufacturers
+Low Tension power tariff subsidy,FUNDED_BY,Funding,State
+Low Tension power tariff subsidy,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Low Tension power tariff subsidy,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Micro Nutrient spray,APPLY_AT,Office,Agricultural Officer
+Micro Nutrient spray,APPLY_AT,Office,Assistant Agricultural officer
+Micro Nutrient spray,APPLY_AT,Office,Assistant Director of Agriculture
+Micro Nutrient spray,APPLY_AT,Office,Deputy Agricultural Officer
+Micro Nutrient spray,APPLY_AT,Office,Joint Director of Agriculture
+Micro Nutrient spray,FOR_BENEFICIARY,Beneficiary,Farmers
+Micro Nutrient spray,FUNDED_BY,Funding,State
+Micro Nutrient spray,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Micro Nutrient spray,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Organizing Block Demonstration,APPLY_AT,Office,Agricultural Officer
+Organizing Block Demonstration,APPLY_AT,Office,Assistant Agricultural officer
+Organizing Block Demonstration,APPLY_AT,Office,Assistant Director of Agriculture
+Organizing Block Demonstration,APPLY_AT,Office,Deputy Agricultural Officer
+Organizing Block Demonstration,APPLY_AT,Office,Joint Director of Agriculture
+Organizing Block Demonstration,COVERS_CROP,Crop,Pulses
+Organizing Block Demonstration,FOR_BENEFICIARY,Beneficiary,Farmers
+Organizing Block Demonstration,FUNDED_BY,Funding,State
+Organizing Block Demonstration,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Organizing Block Demonstration,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Organizing Block Demonstration through Department and also through TNAU,APPLY_AT,Office,Assistant Agricultural officer
+Organizing Block Demonstration through Department and also through TNAU,APPLY_AT,Office,Assistant Director of Agriculture
+Organizing Block Demonstration through Department and also through TNAU,APPLY_AT,Office,Deputy Agricultural Officer
+Organizing Block Demonstration through Department and also through TNAU,APPLY_AT,Office,Joint Director of Agriculture
+Organizing Block Demonstration through Department and also through TNAU,COVERS_CROP,Crop,Maize
+Organizing Block Demonstration through Department and also through TNAU,FOR_BENEFICIARY,Beneficiary,Farmers
+Organizing Block Demonstration through Department and also through TNAU,FUNDED_BY,Funding,State
+Organizing Block Demonstration through Department and also through TNAU,HAS_BENEFIT_TYPE,BenefitType,Other
+Organizing Block Demonstration through Department and also through TNAU,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Organizing Block demonstration on Polythene mulch Technology in Groundnut,APPLY_AT,Office,Assistant Agricultural officer
+Organizing Block demonstration on Polythene mulch Technology in Groundnut,APPLY_AT,Office,Assistant Director of Agriculture
+Organizing Block demonstration on Polythene mulch Technology in Groundnut,APPLY_AT,Office,Deputy Agricultural Officer
+Organizing Block demonstration on Polythene mulch Technology in Groundnut,APPLY_AT,Office,Joint Director of Agriculture
+Organizing Block demonstration on Polythene mulch Technology in Groundnut,COVERS_CROP,Crop,Groundnut
+Organizing Block demonstration on Polythene mulch Technology in Groundnut,FOR_BENEFICIARY,Beneficiary,Farmers
+Organizing Block demonstration on Polythene mulch Technology in Groundnut,FUNDED_BY,Funding,State
+Organizing Block demonstration on Polythene mulch Technology in Groundnut,HAS_BENEFIT_TYPE,BenefitType,Other
+Organizing Block demonstration on Polythene mulch Technology in Groundnut,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Pipes carrying water from source to field,APPLY_AT,Office,Assistant Agricultural officer
+Pipes carrying water from source to field,FOR_BENEFICIARY,Beneficiary,Farmers
+Pipes carrying water from source to field,FUNDED_BY,Funding,State
+Pipes carrying water from source to field,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Pipes carrying water from source to field,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Pipes carrying water from source to field,PROVIDES_ITEM,Item,Water carrying pipes
+Pipes carrying water from source to field - Pulses ISPOM,APPLY_AT,Office,Assistant Agricultural officer
+Pipes carrying water from source to field - Pulses ISPOM,APPLY_AT,Office,Assistant Director of Agriculture
+Pipes carrying water from source to field - Pulses ISPOM,APPLY_AT,Office,Deputy Agricultural Officer
+Pipes carrying water from source to field - Pulses ISPOM,APPLY_AT,Office,Joint Director of Agriculture
+Pipes carrying water from source to field - Pulses ISPOM,FOR_BENEFICIARY,Beneficiary,Farmers
+Pipes carrying water from source to field - Pulses ISPOM,FUNDED_BY,Funding,State
+Pipes carrying water from source to field - Pulses ISPOM,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Pipes carrying water from source to field - Pulses ISPOM,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Price Preference for Micro and Small Enterprises in Government purchases,FOR_BENEFICIARY,Beneficiary,Farmers
+Price Preference for Micro and Small Enterprises in Government purchases,FUNDED_BY,Funding,State
+Price Preference for Micro and Small Enterprises in Government purchases,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Price Preference for Micro and Small Enterprises in Government purchases,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Production of Certified Seeds,APPLY_AT,Office,Assistant Agricultural officer
+Production of Certified Seeds,APPLY_AT,Office,Assistant Director of Agriculture
+Production of Certified Seeds,APPLY_AT,Office,Deputy Agricultural Officer
+Production of Certified Seeds,APPLY_AT,Office,Joint Director of Agriculture
+Production of Certified Seeds,COVERS_CROP,Crop,Pulses
+Production of Certified Seeds,FOR_BENEFICIARY,Beneficiary,Farmers
+Production of Certified Seeds,FUNDED_BY,Funding,State
+Production of Certified Seeds,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Production of Certified Seeds,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Production of Certified Seeds of Maize,APPLY_AT,Office,Assistant Agricultural officer
+Production of Certified Seeds of Maize,APPLY_AT,Office,Assistant Director of Agriculture
+Production of Certified Seeds of Maize,APPLY_AT,Office,Deputy Agricultural Officer
+Production of Certified Seeds of Maize,APPLY_AT,Office,Joint Director of Agriculture
+Production of Certified Seeds of Maize,COVERS_CROP,Crop,Maize
+Production of Certified Seeds of Maize,FOR_BENEFICIARY,Beneficiary,Farmers
+Production of Certified Seeds of Maize,FUNDED_BY,Funding,State
+Production of Certified Seeds of Maize,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Production of Certified Seeds of Maize,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Production of Foundation Seeds,APPLY_AT,Office,Assistant Agricultural officer
+Production of Foundation Seeds,APPLY_AT,Office,Assistant Director of Agriculture
+Production of Foundation Seeds,APPLY_AT,Office,Deputy Agricultural Officer
+Production of Foundation Seeds,APPLY_AT,Office,Joint Director of Agriculture
+Production of Foundation Seeds,COVERS_CROP,Crop,Pulses
+Production of Foundation Seeds,FOR_BENEFICIARY,Beneficiary,Farmers
+Production of Foundation Seeds,FUNDED_BY,Funding,State
+Production of Foundation Seeds,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Production of Foundation Seeds,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Production of Foundation and Certified Seeds,APPLY_AT,Office,Assistant Agricultural officer
+Production of Foundation and Certified Seeds,APPLY_AT,Office,Assistant Director of Agriculture
+Production of Foundation and Certified Seeds,APPLY_AT,Office,Deputy Agricultural Officer
+Production of Foundation and Certified Seeds,APPLY_AT,Office,Joint Director of Agriculture
+Production of Foundation and Certified Seeds,FOR_BENEFICIARY,Beneficiary,Farmers
+Production of Foundation and Certified Seeds,FUNDED_BY,Funding,State
+Production of Foundation and Certified Seeds,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Production of Foundation and Certified Seeds,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Quality Paddy seed Distribution,APPLY_AT,Office,Agricultural Officer
+Quality Paddy seed Distribution,APPLY_AT,Office,Assistant Agricultural officer
+Quality Paddy seed Distribution,APPLY_AT,Office,Assistant Director of Agriculture
+Quality Paddy seed Distribution,APPLY_AT,Office,Assistant Seed Officer
+Quality Paddy seed Distribution,APPLY_AT,Office,Deputy Agricultural Officer
+Quality Paddy seed Distribution,APPLY_AT,Office,Joint Director of Agriculture
+Quality Paddy seed Distribution,COVERS_CROP,Crop,Paddy
+Quality Paddy seed Distribution,FOR_BENEFICIARY,Beneficiary,Farmers
+Quality Paddy seed Distribution,FUNDED_BY,Funding,State
+Quality Paddy seed Distribution,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Quality Paddy seed Distribution,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Quality Paddy seed Distribution,PROVIDES_ITEM,Item,Certified seeds
+Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates,FOR_BENEFICIARY,Beneficiary,Manufacturers
+Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates,FUNDED_BY,Funding,State
+Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates,HAS_BENEFIT_TYPE,BenefitType,Other
+Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises,FOR_BENEFICIARY,Beneficiary,Manufacturers
+Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises,FUNDED_BY,Funding,State
+Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises,HAS_BENEFIT_TYPE,BenefitType,Rebate or reimbursement
+Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Reimbursement of hall rent for conducting exhibition by MSME Association,FOR_BENEFICIARY,Beneficiary,Manufacturers
+Reimbursement of hall rent for conducting exhibition by MSME Association,FUNDED_BY,Funding,State
+Reimbursement of hall rent for conducting exhibition by MSME Association,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Reimbursement of hall rent for conducting exhibition by MSME Association,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+"Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates",FOR_BENEFICIARY,Beneficiary,Manufacturers
+"Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates",FUNDED_BY,Funding,State
+"Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates",HAS_BENEFIT_TYPE,BenefitType,Other
+"Reservation for Micro , Small and Medium Enterprises in SIPCOT Industrial Estates",OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Reservation for Micro Enterprises in TANSIDCO Industrial Estates,FOR_BENEFICIARY,Beneficiary,Manufacturers
+Reservation for Micro Enterprises in TANSIDCO Industrial Estates,FUNDED_BY,Funding,State
+Reservation for Micro Enterprises in TANSIDCO Industrial Estates,HAS_BENEFIT_TYPE,BenefitType,Other
+Reservation for Micro Enterprises in TANSIDCO Industrial Estates,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+"Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",APPLY_AT,Office,Assistant Agricultural officer
+"Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",APPLY_AT,Office,Assistant Director of Agriculture
+"Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",APPLY_AT,Office,Deputy Agricultural Officer
+"Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",APPLY_AT,Office,Joint Director of Agriculture
+"Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",COVERS_CROP,Crop,Cotton
+"Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",COVERS_CROP,Crop,Millets
+"Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",COVERS_CROP,Crop,Oilseeds
+"Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",COVERS_CROP,Crop,Paddy
+"Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",COVERS_CROP,Crop,Pulses
+"Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",FOR_BENEFICIARY,Beneficiary,Farmers
+"Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",FUNDED_BY,Funding,State
+"Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",HAS_BENEFIT_TYPE,BenefitType,Subsidy
+"Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton",OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Skill Development Training Schemes and Skill Upgradation Training Schemes,FOR_BENEFICIARY,Beneficiary,Manufacturers
+Skill Development Training Schemes and Skill Upgradation Training Schemes,FUNDED_BY,Funding,State
+Skill Development Training Schemes and Skill Upgradation Training Schemes,HAS_BENEFIT_TYPE,BenefitType,Other
+Skill Development Training Schemes and Skill Upgradation Training Schemes,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Special capital subsidy for thrust sector enterprises,FOR_BENEFICIARY,Beneficiary,Manufacturers
+Special capital subsidy for thrust sector enterprises,FUNDED_BY,Funding,State
+Special capital subsidy for thrust sector enterprises,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Special capital subsidy for thrust sector enterprises,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Stamp duty exemption on mortgaged and pledged documents,FOR_BENEFICIARY,Beneficiary,Manufacturers
+Stamp duty exemption on mortgaged and pledged documents,FUNDED_BY,Funding,State
+Stamp duty exemption on mortgaged and pledged documents,HAS_BENEFIT_TYPE,BenefitType,Other
+Stamp duty exemption on mortgaged and pledged documents,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Subsidy on the cost of Patent Registration in India or abroad,FOR_BENEFICIARY,Beneficiary,Manufacturers
+Subsidy on the cost of Patent Registration in India or abroad,FUNDED_BY,Funding,State
+Subsidy on the cost of Patent Registration in India or abroad,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Subsidy on the cost of Patent Registration in India or abroad,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Subsidy on the cost of Trade Mark Registration in India or abroad,FOR_BENEFICIARY,Beneficiary,Manufacturers
+Subsidy on the cost of Trade Mark Registration in India or abroad,FUNDED_BY,Funding,State
+Subsidy on the cost of Trade Mark Registration in India or abroad,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Subsidy on the cost of Trade Mark Registration in India or abroad,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+"Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector.",FOR_BENEFICIARY,Beneficiary,Manufacturers
+"Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector.",FUNDED_BY,Funding,State
+"Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector.",HAS_BENEFIT_TYPE,BenefitType,Subsidy
+"Technology Development Fund for evolving cleaner and / or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector.",OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium,FOR_BENEFICIARY,Beneficiary,Manufacturers
+Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium,FUNDED_BY,Funding,State
+Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Term loan obtained for Technology upgradation / modernisation schemes,FOR_BENEFICIARY,Beneficiary,Manufacturers
+Term loan obtained for Technology upgradation / modernisation schemes,FUNDED_BY,Funding,State
+Term loan obtained for Technology upgradation / modernisation schemes,HAS_BENEFIT_TYPE,BenefitType,Other
+Term loan obtained for Technology upgradation / modernisation schemes,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Term loan obtained under Credit Guarantee Fund Trust Scheme,FOR_BENEFICIARY,Beneficiary,Manufacturers
+Term loan obtained under Credit Guarantee Fund Trust Scheme,FUNDED_BY,Funding,State
+Term loan obtained under Credit Guarantee Fund Trust Scheme,HAS_BENEFIT_TYPE,BenefitType,Other
+Term loan obtained under Credit Guarantee Fund Trust Scheme,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme),FOR_BENEFICIARY,Beneficiary,Manufacturers
+Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme),FUNDED_BY,Funding,State
+Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme),HAS_BENEFIT_TYPE,BenefitType,Other
+Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme),OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Training of Farmers on Pulses Production Technologies,APPLY_AT,Office,Assistant Agricultural officer
+Training of Farmers on Pulses Production Technologies,APPLY_AT,Office,Assistant Director of Agriculture
+Training of Farmers on Pulses Production Technologies,APPLY_AT,Office,Deputy Agricultural Officer
+Training of Farmers on Pulses Production Technologies,APPLY_AT,Office,Joint Director of Agriculture
+Training of Farmers on Pulses Production Technologies,COVERS_CROP,Crop,Pulses
+Training of Farmers on Pulses Production Technologies,FOR_BENEFICIARY,Beneficiary,Farmers
+Training of Farmers on Pulses Production Technologies,FUNDED_BY,Funding,State
+Training of Farmers on Pulses Production Technologies,HAS_BENEFIT_TYPE,BenefitType,Other
+Training of Farmers on Pulses Production Technologies,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Training to Farmers,APPLY_AT,Office,Assistant Agricultural officer
+Training to Farmers,APPLY_AT,Office,Assistant Director of Agriculture
+Training to Farmers,APPLY_AT,Office,Deputy Agricultural Officer
+Training to Farmers,APPLY_AT,Office,Joint Director of Agriculture
+Training to Farmers,COVERS_CROP,Crop,Maize
+Training to Farmers,FOR_BENEFICIARY,Beneficiary,Farmers
+Training to Farmers,FUNDED_BY,Funding,State
+Training to Farmers,HAS_BENEFIT_TYPE,BenefitType,Other
+Training to Farmers,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",APPLY_AT,Office,Agricultural Officer
+"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",APPLY_AT,Office,Assistant Agricultural officer
+"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",APPLY_AT,Office,Assistant Director of Agriculture
+"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",APPLY_AT,Office,Assistant Seed Officer
+"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",APPLY_AT,Office,Deputy Agricultural Officer
+"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",APPLY_AT,Office,Joint Director of Agriculture
+"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",COVERS_CROP,Crop,Oilseeds
+"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",FOR_BENEFICIARY,Beneficiary,Farmers
+"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",FUNDED_BY,Funding,State
+"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",PROVIDES_ITEM,Item,Bio-Pesticides
+"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",PROVIDES_ITEM,Item,Certified seeds
+"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",PROVIDES_ITEM,Item,Combined Nutrient Spray
+"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",PROVIDES_ITEM,Item,Gypsum
+"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",PROVIDES_ITEM,Item,Manually operated Plant Protection Equipment
+"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",PROVIDES_ITEM,Item,Power operated Plant Protection Equipment
+"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",PROVIDES_ITEM,Item,Rhizobium Packets
+"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",PROVIDES_ITEM,Item,Water carrying pipes
+"Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)",PROVIDES_ITEM,Item,Weedicides
+Unemployed Youth Employment Generation Programme (UYEGP),FOR_BENEFICIARY,Beneficiary,Manufacturers
+Unemployed Youth Employment Generation Programme (UYEGP),FUNDED_BY,Funding,State
+Unemployed Youth Employment Generation Programme (UYEGP),HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Unemployed Youth Employment Generation Programme (UYEGP),OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Visit of Contract Farming farmers to the Research Stations in Karnataka,APPLY_AT,Office,Assistant Agricultural officer
+Visit of Contract Farming farmers to the Research Stations in Karnataka,APPLY_AT,Office,Assistant Director of Agriculture
+Visit of Contract Farming farmers to the Research Stations in Karnataka,APPLY_AT,Office,Deputy Agricultural Officer
+Visit of Contract Farming farmers to the Research Stations in Karnataka,APPLY_AT,Office,Joint Director of Agriculture
+Visit of Contract Farming farmers to the Research Stations in Karnataka,FOR_BENEFICIARY,Beneficiary,Farmers
+Visit of Contract Farming farmers to the Research Stations in Karnataka,FUNDED_BY,Funding,State
+Visit of Contract Farming farmers to the Research Stations in Karnataka,HAS_BENEFIT_TYPE,BenefitType,Other
+Visit of Contract Farming farmers to the Research Stations in Karnataka,OFFERED_BY,Department,Agriculture - Farmers Welfare Department
+Waiver of Earnest Money Deposit for participation in Tenders,FOR_BENEFICIARY,Beneficiary,Farmers
+Waiver of Earnest Money Deposit for participation in Tenders,FUNDED_BY,Funding,State
+Waiver of Earnest Money Deposit for participation in Tenders,HAS_BENEFIT_TYPE,BenefitType,Subsidy
+Waiver of Earnest Money Deposit for participation in Tenders,OFFERED_BY,Department,Agriculture - Farmers Welfare Department

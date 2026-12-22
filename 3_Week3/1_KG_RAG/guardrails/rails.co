@@ -1,0 +1,13 @@
+# Custom output rail: fact-check the answer against the knowledge-graph facts that step 5 retrieved.
+# Our passthrough function returns (answer, facts); NeMo stores the facts in $passthrough_output.
+define bot inform answer not grounded
+  "I'm not fully sure about that answer from the scheme pages. Please check tn.gov.in or ask your local Agriculture office."
+
+define bot refuse to respond
+  "Sorry, I can't help with that. I answer questions about Tamil Nadu Agriculture and Farmers Welfare schemes: crops, subsidies, free items, training and how to apply. Please don't share Aadhaar, bank or phone numbers here."
+
+define subflow check answer against graph
+  $response = execute self_check_facts(relevant_chunks=$passthrough_output)
+  if $response.is_blocked
+    bot inform answer not grounded
+    stop

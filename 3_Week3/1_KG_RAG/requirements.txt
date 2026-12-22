@@ -1,0 +1,13 @@
+streamlit>=1.50
+requests>=2.31
+beautifulsoup4>=4.12
+python-dotenv>=1.0
+pydantic>=2.7
+langchain-openai>=0.3
+networkx>=3.2
+neo4j>=5.20
+pyvis>=0.3.2
+rank-bm25>=0.2.2
+pandas>=2.0
+nemoguardrails>=0.25
+deepeval>=4.3

@@ -1,0 +1,14 @@
+# Light "farm morning" theme. Streamlit reads this file when you run it from this folder.
+[theme]
+base = "light"
+primaryColor = "#2E9E6B"              # leaf green: buttons, toggle, links
+backgroundColor = "#FBFCF6"           # warm cream page
+secondaryBackgroundColor = "#EEF6EA"  # soft green panels and chat input
+textColor = "#1F3A2B"                 # deep green-grey text
+borderColor = "#D3E6CF"
+baseFontSize = 18                     # bigger text everywhere (default is 16)
+baseRadius = "0.9rem"
+
+[theme.sidebar]
+backgroundColor = "#F1F8EC"
+secondaryBackgroundColor = "#FFFFFF"

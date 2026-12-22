@@ -1,0 +1,21 @@
+# NeMo Guardrails configuration for the TN schemes chatbot.
+#
+#   user message -> INPUT RAIL (self check input)
+#                -> knowledge-graph RAG answers (our Python function, registered as passthrough_fn)
+#                -> OUTPUT RAILS (self check output, then fact check against the graph facts)
+models:
+  - type: main
+    engine: openai
+    model: gpt-4o-mini
+
+# The answer is produced by our knowledge-graph pipeline, not by NeMo's own LLM prompt.
+passthrough: True
+
+rails:
+  input:
+    flows:
+      - self check input              # blocks off-topic, jailbreak and personal-data messages
+  output:
+    flows:
+      - self check output             # blocks unsafe or impolite answers
+      - check answer against graph    # blocks answers not supported by the graph facts (rails.co)
