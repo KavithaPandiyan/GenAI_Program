@@ -1,0 +1,11 @@
+playwright>=1.66
+beautifulsoup4
+openai
+faiss-cpu
+rank-bm25
+flashrank
+langsmith
+python-dotenv
+tokenizers<1
+networkx
+streamlit

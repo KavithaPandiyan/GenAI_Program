@@ -1,0 +1,208 @@
+﻿id,question,mode,Facts found,Faithfulness,Answer relevancy,Contextual recall,missing,check2,seconds,answer
+1,What is the subsidy for a conoweeder?,RAG only,1.0,1.0,1.0,1.0,,9,22.3,"The conoweeder support is provided in different ways across these programmes.
+
+- **Cereals Development Programme - Paddy**
+  - A conoweeder is part of the System of Rice Intensification demonstration package, which covers improved seed, a conoweeder, a marker, biofertilizers and micronutrient mixture.
+  - The package subsidy is Rs 3,000 per demonstration of 0.4 ha.
+  - The demonstration scheme operates in all districts except Chennai, The Nilgiris, Nagapattinam, Tiruvarur, Sivaganga, Ramanathapuram and Pudukkottai.
+- **Promoting SRI (System of Rice Intensification) and Conoweeder Distribution to Women Groups**
+  - For SRI demonstrations, a conoweeder and marker are supplied together at Rs 2,200 per ha.
+  - Farmers adopting SRI in all districts except Chennai, The Nilgiris and Kanyakumari are covered.
+  - Five conoweeders and one marker are supplied free of cost to each women’s group at Rs 7,400 per group for custom hiring.
+  - This group distribution covers 3,000 TANWABE or SHG women’s groups in all districts except Chennai and The Nilgiris.
+- **National Food Security Mission - Rice (NFSM)**
+  - Conoweeders and other farm implements are supported at Rs 3,000 per implement per farmer, or 50% of the cost, whichever is less.
+  - The mission operates in Nagapattinam, Pudukkottai, Ramanathapuram, Sivaganga and Tiruvarur districts."
+1,What is the subsidy for a conoweeder?,KG RAG only,0.8571428571428572,1.0,1.0,0.6666666666666666,per (SRI )?demonstration,10,11.5,"The conoweeder support is as follows:
+
+- **National Food Security Mission - Rice (NFSM)**: Each farmer can receive an incentive of Rs 3,000 per implement or 50% of the cost, whichever is less, for a conoweeder.
+- **Promoting SRI (System of Rice Intensification) and Conoweeder Distribution to Women Groups**
+  - Farmers adopting SRI in all districts except Chennai, The Nilgiris and Kanyakumari can receive a conoweeder and marker at Rs 2,200 per hectare.
+  - TANWABE or SHG women groups in all districts except Chennai and The Nilgiris can receive conoweeders and a marker free of cost, at Rs 7,400 per women group.
+- **Cereals Development Programme - Paddy**: The programme covers conoweeders, but no amount is given."
+1,What is the subsidy for a conoweeder?,Hybrid RAG,1.0,1.0,1.0,1.0,,10,18.8,"Conoweeder support is provided as follows.
+
+- **Cereals Development Programme - Paddy**: A conoweeder is part of the System of Rice Intensification demonstration package, which provides Rs 3000 per demonstration of 0.4 ha for improved seed, a conoweeder, a marker, bio fertilizers and micro nutrient mixture.
+- **Promoting SRI (System of Rice Intensification) and Conoweeder Distribution to Women Groups**
+  - For SRI demonstrations, conoweeder and marker are supplied together at Rs.2200 per ha to farmers adopting SRI in all districts except Chennai, The Nilgiris and Kanyakumari.
+  - For custom hiring, five conoweeders and one marker are supplied free of cost at Rs.7400 per women group to 3000 TANWABE / SHG Women Groups in all districts except Chennai and The Nilgiris.
+- **National Food Security Mission - Rice (NFSM)**: Incentives for a conoweeder and other farm implements are Rs.3000 per implement per farmer or 50% of the cost, whichever is less."
+2,Which schemes does the Joint Director of Agriculture handle?,RAG only,1.0,1.0,1.0,1.0,,10,10.5,"The Joint Director of Agriculture is listed at the District Level for these schemes.
+
+- **Seed Village Scheme**: The Joint Director of Agriculture at the District Level is an officer to contact.
+- **Seed Multiplication Scheme of Paddy (Quality Seed Production)**: The Joint Director of Agriculture at the District Level is an officer to contact.
+- **Cereals Development Programme - Paddy**: The Joint Director of Agriculture at the District Level is an officer to contact.
+- **Tamil Nadu Agricultural Modernization and Water Bodies Restoration Management (IAMWARM)**: The Joint Director of Agriculture at the District Level is an officer to contact.
+- **National Food Security Mission - Rice (NFSM)**: The Joint Director of Agriculture at the District Level is an officer to contact."
+2,Which schemes does the Joint Director of Agriculture handle?,KG RAG only,1.0,1.0,1.0,1.0,,10,7.8,"The Joint Director of Agriculture (District) handles these schemes:
+
+- **Seed Multiplication Scheme of Paddy (Quality Seed Production)**
+- **Cereals Development Programme - Paddy**
+- **Tamil Nadu Agricultural Modernization and Water Bodies Restoration Management (IAMWARM)**
+- **Seed Village Scheme**
+- **National Food Security Mission - Rice (NFSM)**"
+2,Which schemes does the Joint Director of Agriculture handle?,Hybrid RAG,1.0,1.0,1.0,1.0,,10,11.3,"The Joint Director of Agriculture at the District Level is listed as an officer to contact for these schemes.
+
+- **Seed Village Scheme**: The Joint Director of Agriculture at the District Level is an officer to contact.
+- **Seed Multiplication Scheme of Paddy (Quality Seed Production)**: The Joint Director of Agriculture at the District Level is an officer to contact.
+- **Cereals Development Programme - Paddy**: The Joint Director of Agriculture at the District Level is an officer to contact.
+- **Tamil Nadu Agricultural Modernization and Water Bodies Restoration Management (IAMWARM)**: The Joint Director of Agriculture at the District Level is an officer to contact.
+- **National Food Security Mission - Rice (NFSM)**: The Joint Director of Agriculture at the District Level is an officer to contact."
+3,What is the pumpset subsidy for SC/ST farmers?,RAG only,0.8,1.0,1.0,1.0,1500,10,10.5,"The pumpset subsidy for SC/ST farmers is:
+
+- **Replacement of Old Pumpsets with New Pumpsets**
+  - For pumpsets below 5 HP, SC/ST farmers get a subsidy of Rs. 3,500 or 50% of the cost of the pumpset, whichever is less.
+  - For pumpsets of 5 HP and above, SC/ST farmers get a subsidy of Rs. 6,000 or 50% of the cost of the pumpset, whichever is less."
+3,What is the pumpset subsidy for SC/ST farmers?,KG RAG only,0.8,1.0,1.0,1.0,1500,7,17.2,"The pumpset subsidy for SC/ST farmers is:
+
+- **Replacement of Old Pumpsets with New Pumpsets**
+  - For a pumpset below 5 HP, SC/ST farmers can receive Rs. 3,500 or 50% of the pumpset cost, whichever is less.
+  - For a pumpset of 5 HP and above, SC/ST farmers can receive Rs. 6,000 or 50% of the pumpset cost, whichever is less."
+3,What is the pumpset subsidy for SC/ST farmers?,Hybrid RAG,0.8,1.0,1.0,1.0,1500,10,12.0,"The pumpset subsidy for SC/ST farmers is:
+
+- **Replacement of Old Pumpsets with New Pumpsets**
+  - For pumpsets below 5 HP, SC/ST farmers receive a subsidy of Rs. 3,500 or 50% of the cost of the pumpset, whichever is less.
+  - For pumpsets of 5 HP and above, SC/ST farmers receive a subsidy of Rs. 6,000 or 50% of the cost of the pumpset, whichever is less."
+4,Whom should I contact for the Seed Village Scheme?,RAG only,1.0,1.0,1.0,1.0,,10,7.9,"You can contact these agriculture officers:
+
+- **Seed Village Scheme**
+  - At the village level, contact the Assistant Agricultural Officer.
+  - At the block level, contact the Assistant Seed Officer, Deputy Agricultural Officer, or Agricultural Officer.
+  - At the block level, you can also contact the Assistant Director of Agriculture.
+  - At the district level, contact the Joint Director of Agriculture."
+4,Whom should I contact for the Seed Village Scheme?,KG RAG only,1.0,1.0,1.0,1.0,,10,6.9,"For the Seed Village Scheme, contact these officers:
+
+- **Seed Village Scheme**
+  - Contact the Assistant Agricultural Officer (Village).
+  - Contact the Assistant Seed Officer (Block).
+  - Contact the Deputy Agricultural Officer (Block).
+  - Contact the Agricultural Officer (Block).
+  - Contact the Assistant Director of Agriculture (Block).
+  - Contact the Joint Director of Agriculture (District)."
+4,Whom should I contact for the Seed Village Scheme?,Hybrid RAG,1.0,1.0,1.0,1.0,,10,11.2,"For the Seed Village Scheme, contact these agriculture officers.
+
+- **Seed Village Scheme**
+  - At the village level, contact the Assistant Agricultural Officer.
+  - At the block level, contact the Assistant Seed Officer, Deputy Agricultural Officer, Agricultural Officer, or Assistant Director of Agriculture.
+  - At the district level, contact the Joint Director of Agriculture."
+5,What is the hire charge per hour for a tractor and a bulldozer?,RAG only,1.0,1.0,1.0,1.0,,10,8.7,"The hire charges are:
+
+- **Land Development Scheme**
+  - The tractor hire charge is Rs. 265 per hour with diesel.
+  - The bulldozer hire charge is Rs. 670 per hour with diesel."
+5,What is the hire charge per hour for a tractor and a bulldozer?,KG RAG only,1.0,0.6666666666666666,0.75,1.0,,10,6.0,"The hire charges are as follows.
+
+- **Land Development Scheme**
+  - A tractor costs Rs. 265 per hour, including diesel.
+  - A bulldozer costs Rs. 670 per hour, including diesel.
+- **Agricultural Mechanisation Programme**"
+5,What is the hire charge per hour for a tractor and a bulldozer?,Hybrid RAG,1.0,1.0,0.5,1.0,,10,17.4,"The hire charges and related machinery support are listed below.
+
+- **Land Development Scheme**
+  - The Agricultural Engineering Department hires out tractors to farmers at Rs 265 per hour with diesel.
+  - The Agricultural Engineering Department hires out bulldozers to farmers at Rs 670 per hour with diesel.
+  - Farmers of all categories are eligible.
+- **Agricultural Mechanisation Programme**
+  - The programme provides subsidy assistance for procuring agricultural machinery and implements, including tractors.
+  - The subsidy is 25% of the machinery or implement cost, or the Government of India ceiling limit for that machinery or implement, whichever is less.
+
+The Agricultural Mechanisation Programme does not give an hourly hire charge for tractors or bulldozers."
+6,What is the minimum credit limit of the Kisan Credit Card and how long is it valid?,RAG only,1.0,1.0,0.5,1.0,,10,8.4,"The Kisan Credit Card details are:
+
+- **Institutional Credit Facilities (Central)**
+  - The minimum credit limit is Rs. 3,000.
+  - The card is valid for 3 years, subject to annual review."
+6,What is the minimum credit limit of the Kisan Credit Card and how long is it valid?,KG RAG only,0.33333333333333337,1.0,1.0,0.0,3 years|three years; annual review|reviewed (annually|every year)|yearly review,10,9.3,"The available information is:
+
+- **Institutional Credit Facilities (Central)**: The Kisan Credit Card benefit is Rs. 3,000 for all agriculture clients with a good track record for the last two years.
+
+The card’s validity period is not given."
+6,What is the minimum credit limit of the Kisan Credit Card and how long is it valid?,Hybrid RAG,1.0,1.0,1.0,1.0,,10,7.3,"The Kisan Credit Card details are:
+
+- **Institutional Credit Facilities (Central)**
+  - The minimum credit limit is Rs. 3,000.
+  - The card is valid for 3 years, subject to annual review."
+7,In which districts does the National Food Security Mission - Rice work?,RAG only,1.0,1.0,1.0,1.0,,10,10.8,"The National Food Security Mission - Rice operates in these districts:
+
+- **National Food Security Mission - Rice (NFSM)**: It operates in Nagapattinam, Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts."
+7,In which districts does the National Food Security Mission - Rice work?,KG RAG only,1.0,1.0,0.8333333333333334,1.0,,10,7.4,"The scheme works in these districts:
+
+- **National Food Security Mission - Rice (NFSM)**
+  - It works in Nagapattinam district.
+  - It works in Pudukkottai district.
+  - It works in Ramanathapuram district.
+  - It works in Sivagangai district.
+  - It works in Tiruvarur district.
+- **Rain Water Harvesting and Runoff Management Programme (including NABARD assisted)**"
+7,In which districts does the National Food Security Mission - Rice work?,Hybrid RAG,1.0,1.0,0.5,1.0,,10,9.5,"The districts listed are:
+
+- **National Food Security Mission - Rice (NFSM)**: It operates in Nagapattinam, Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts.
+- **Rain Water Harvesting and Runoff Management Programme (including NABARD assisted)**"
+8,What was the minimum support price for paddy in 2010-11?,RAG only,1.0,1.0,1.0,1.0,,10,14.8,"The paddy minimum support prices in 2010–11 were:
+
+- **Minimum Support Price Scheme (MSP) (Central)**
+  - The minimum support price for common paddy was 1000.
+  - The minimum support price for Grade 'A' paddy was 1030."
+8,What was the minimum support price for paddy in 2010-11?,KG RAG only,1.0,1.0,1.0,1.0,,7,12.6,"The paddy minimum support prices for 2010–11 were:
+
+- **Minimum Support Price Scheme (MSP) (Central)**
+  - The minimum support price for common paddy was Rs 1,000.
+  - The minimum support price for Grade ‘A’ paddy was Rs 1,030."
+8,What was the minimum support price for paddy in 2010-11?,Hybrid RAG,1.0,1.0,1.0,1.0,,7,10.3,"The minimum support prices for paddy in 2010-11 were:
+
+- **Minimum Support Price Scheme (MSP) (Central)**
+  - The minimum support price for Common variety paddy was Rs 1,000 in 2010-11.
+  - The minimum support price for Grade 'A' paddy was Rs 1,030 in 2010-11."
+9,Who sponsors the Crop Insurance Scheme in Kerala and who is eligible?,RAG only,1.0,1.0,1.0,1.0,,10,8.3,"The scheme details are:
+
+- **Crop Insurance Scheme (Kerala)**
+  - The State Government sponsors the scheme.
+  - Any farmer is eligible."
+9,Who sponsors the Crop Insurance Scheme in Kerala and who is eligible?,KG RAG only,1.0,1.0,0.6666666666666666,0.0,,10,8.9,"Here is the information about the scheme.
+
+- **Crop Insurance Scheme (Kerala)**
+  - The State Government runs the scheme through the Agriculture Department.
+  - Any farmer is eligible, including small and marginal farmers."
+9,Who sponsors the Crop Insurance Scheme in Kerala and who is eligible?,Hybrid RAG,1.0,1.0,1.0,1.0,,10,10.3,"Here is the sponsor and eligibility information.
+
+- **Crop Insurance Scheme (Kerala)**
+  - The State Government sponsors the scheme.
+  - Any farmer is eligible."
+10,What subsidies are available for paddy seeds?,RAG only,0.7142857142857143,1.0,1.0,0.75,NFSM|National Food Security; 2000,10,14.1,"The paddy seed subsidies and seed-related assistance are listed below.
+
+- **Cereals Development Programme - Paddy**
+  - All farmers can receive a subsidy of Rs. 5 per kg of paddy seed at the sale price when buying from Agricultural Extension Centres, or 50% of the cost, whichever is less.
+  - Improved seed is part of the System of Rice Intensification demonstration package, which also includes a Conoweeder, Marker, biofertilizers and micronutrient mixture: Rs. 3,000 per demonstration of 0.4 ha.
+- **Seed Multiplication Scheme of Paddy (Quality Seed Production)**: Farmers who produce and supply seeds to the Department of Agriculture on contract can receive a premium of Rs. 2 per kg for producing Certified class seeds.
+- **Integrated Cereal Development Programme (ICDP) - Rice (Central)**: All categories of farmers can receive a subsidy on certified quality seeds, but the subsidy per farmer or activity cannot exceed 25% of the cost or the approved subsidy level under the schemes, whichever is lower.
+- **Seed Village Scheme**: Farmers willing to produce quality seeds for their own use and for distribution to other farmers can receive Foundation or Certified paddy seeds at 50% of the cost."
+10,What subsidies are available for paddy seeds?,KG RAG only,1.0,1.0,1.0,0.75,,10,22.5,"The following paddy seed subsidies are listed in the schemes.
+
+- **Seed Village Scheme**: All farmers in the State can get paddy seeds at 50% of the cost.
+- **Cereals Development Programme - Paddy**
+  - All farmers can get a subsidy of Rs. 5 per kg of paddy seeds or 50% of the cost, whichever is less.
+  - Preference is given to small and marginal women farmers, and 30% of the benefit flows to SC/ST farmers.
+- **National Food Security Mission - Rice (NFSM)**
+  - Farmers can receive a production incentive of Rs. 1,000 per quintal for hybrid rice seeds.
+  - Farmers can receive a distribution subsidy of Rs. 2,000 per quintal for hybrid rice seeds or 50% of the cost, whichever is less.
+- **Seed Multiplication Scheme of Paddy (Quality Seed Production)**
+  - Farmers who produce seeds and supply them to the Department of Agriculture on a contract basis can receive the benefit for seeds produced.
+  - Certified class seeds receive Rs. 2 per kg of seed.
+  - Preference is given to farm women groups and Farmers Interest Groups."
+10,What subsidies are available for paddy seeds?,Hybrid RAG,1.0,1.0,1.0,1.0,,10,17.0,"These schemes provide the following support for paddy seeds.
+
+- **Cereals Development Programme - Paddy**
+  - All farmers can receive a subsidy of Rs. 5 per kg of paddy seeds when buying them at Agricultural Extension Centers, or 50% of the cost, whichever is less.
+  - Preference is given to small and marginal women farmers, and 30% flow is assured to SC/ST farmers.
+- **Seed Multiplication Scheme of Paddy (Quality Seed Production)**
+  - Farmers who produce seeds and supply them to the Department of Agriculture on contract can enroll and register their seed farms.
+  - The premium for producing certified-class paddy seeds is Rs. 2 per kg of seed.
+  - Preference is given to farm women groups and Farmers Interest Groups.
+- **Integrated Cereal Development Programme (ICDP) - Rice (Central)**
+  - All categories of farmers are eligible for subsidy on certified quality seeds under the rice programme.
+  - The subsidy per farmer or per activity cannot exceed 25% of the cost or the present subsidy level approved under the schemes, whichever is lower.
+  - Beneficiaries are selected on the recommendation of the District Agriculture Officer.
+- **Seed Village Scheme**: Farmers in the State who are willing to produce quality seeds on their land for their own use and for distribution to other farmers can receive foundation or certified paddy seeds at 50% of the cost.
+- **National Food Security Mission - Rice (NFSM)**
+  - The production incentive for hybrid rice seeds is Rs. 1,000 per quintal.
+  - The distribution subsidy for hybrid rice seeds is Rs. 2,000 per quintal or 50% of the cost, whichever is less."

@@ -1,0 +1,4105 @@
+{
+ "directed": true,
+ "multigraph": true,
+ "graph": {},
+ "nodes": [
+  {
+   "kind": "Scheme",
+   "name": "Seed Multiplication Scheme of Paddy (Quality Seed Production) (Tamil Nadu)",
+   "region": "Tamil Nadu",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)"
+  },
+  {
+   "kind": "Region",
+   "name": "Tamil Nadu",
+   "id": "Region:tamil nadu"
+  },
+  {
+   "kind": "Category",
+   "name": "Agriculture",
+   "id": "Category:agriculture"
+  },
+  {
+   "kind": "Officer",
+   "name": "Assistant Agricultural Officer (Village)",
+   "id": "Officer:assistant agricultural officer (village)"
+  },
+  {
+   "kind": "Officer",
+   "name": "Assistant Seed Officer (Block)",
+   "id": "Officer:assistant seed officer (block)"
+  },
+  {
+   "kind": "Officer",
+   "name": "Deputy Agricultural Officer (Block)",
+   "id": "Officer:deputy agricultural officer (block)"
+  },
+  {
+   "kind": "Officer",
+   "name": "Agricultural Officer (Block)",
+   "id": "Officer:agricultural officer (block)"
+  },
+  {
+   "kind": "Officer",
+   "name": "Assistant Director of Agriculture (Block)",
+   "id": "Officer:assistant director of agriculture (block)"
+  },
+  {
+   "kind": "Officer",
+   "name": "Joint Director of Agriculture (District)",
+   "id": "Officer:joint director of agriculture (district)"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Seeds produced by farmers [All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis]",
+   "id": "Benefit:seeds produced by farmers [all farmers who produce and supply the seeds to the department of agriculture on contract basis]"
+  },
+  {
+   "kind": "Item",
+   "name": "Seeds produced by farmers",
+   "id": "Item:seeds produced by farmers"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Certified class seeds: Rs.2/- per Kg of seed [Preference will be given to farm women groups, Farmers Interest Groups]",
+   "id": "Benefit:certified class seeds: rs.2/- per kg of seed [preference will be given to farm women groups, farmers interest groups]"
+  },
+  {
+   "kind": "Item",
+   "name": "Certified class seeds",
+   "id": "Item:certified class seeds"
+  },
+  {
+   "kind": "Item",
+   "name": "Seeds",
+   "id": "Item:seeds"
+  },
+  {
+   "kind": "Group",
+   "name": "All farmers",
+   "id": "Group:all farmers"
+  },
+  {
+   "kind": "Group",
+   "name": "Women farmers",
+   "id": "Group:women farmers"
+  },
+  {
+   "kind": "Group",
+   "name": "Small and marginal farmers",
+   "id": "Group:small and marginal farmers"
+  },
+  {
+   "kind": "Group",
+   "name": "SC/ST farmers",
+   "id": "Group:sc/st farmers"
+  },
+  {
+   "kind": "Group",
+   "name": "Women self help groups",
+   "id": "Group:women self help groups"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis are eligible to enroll and register their seed farms under this programme",
+   "id": "Eligibility:all farmers who produce and supply the seeds to the department of agriculture on contract basis are eligible to enroll and register their seed farms under this programme"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "Preference will be given to farm women groups, Farmers Interest Groups",
+   "id": "Eligibility:preference will be given to farm women groups, farmers interest groups"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "The required source seed will be supplied by the Department of Agriculture through the Agricultural Extension Centres on payment",
+   "id": "Eligibility:the required source seed will be supplied by the department of agriculture through the agricultural extension centres on payment"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "The farmers should follow the guidelines given by the field level functionaries / Seed Certification officers to maintain the Quality",
+   "id": "Eligibility:the farmers should follow the guidelines given by the field level functionaries / seed certification officers to maintain the quality"
+  },
+  {
+   "kind": "Organisation",
+   "name": "Department of Agriculture",
+   "id": "Organisation:department of agriculture"
+  },
+  {
+   "kind": "Scheme",
+   "name": "Cereals Development Programme - Paddy (Tamil Nadu)",
+   "region": "Tamil Nadu",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:cereals development programme - paddy (tamil nadu)"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Paddy seeds: Rs.5 per kg or 50% cost whichever is less [All farmers, preference to Small/Marginal women farmers and 30% flow to SC/ST]",
+   "id": "Benefit:paddy seeds: rs.5 per kg or 50% cost whichever is less [all farmers, preference to small/marginal women farmers and 30% flow to sc/st]"
+  },
+  {
+   "kind": "Item",
+   "name": "Paddy seeds",
+   "id": "Item:paddy seeds"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Demonstration: Rs 3000 [per demonstration of 0.4 Ha each]",
+   "id": "Benefit:demonstration: rs 3000 [per demonstration of 0.4 ha each]"
+  },
+  {
+   "kind": "Item",
+   "name": "Demonstration",
+   "id": "Item:demonstration"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Training: Rs.17,000 [30 farmers per training]",
+   "id": "Benefit:training: rs.17,000 [30 farmers per training]"
+  },
+  {
+   "kind": "Item",
+   "name": "Training",
+   "id": "Item:training"
+  },
+  {
+   "kind": "Item",
+   "name": "Conoweeder",
+   "id": "Item:conoweeder"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "All farmers are eligible to avail the subsidy under this scheme",
+   "id": "Eligibility:all farmers are eligible to avail the subsidy under this scheme"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "Preference will be given to Small/Marginal women farmers and 30% flow will be assured to SC/ST",
+   "id": "Eligibility:preference will be given to small/marginal women farmers and 30% flow will be assured to sc/st"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "This Scheme is in operation in all the districts of the state except Chennai, The Nilgiris and NFSM rice implementing districts of Nagapattinam, Tiruvarur, Sivagangai, Ramanathapuram and Pudukkottai",
+   "id": "Eligibility:this scheme is in operation in all the districts of the state except chennai, the nilgiris and nfsm rice implementing districts of nagapattinam, tiruvarur, sivagangai, ramanathapuram and pudukkottai"
+  },
+  {
+   "kind": "District",
+   "name": "Chennai",
+   "id": "District:chennai"
+  },
+  {
+   "kind": "District",
+   "name": "The Nilgiris",
+   "id": "District:the nilgiris"
+  },
+  {
+   "kind": "District",
+   "name": "Nagapattinam",
+   "id": "District:nagapattinam"
+  },
+  {
+   "kind": "District",
+   "name": "Tiruvarur",
+   "id": "District:tiruvarur"
+  },
+  {
+   "kind": "District",
+   "name": "Sivagangai",
+   "id": "District:sivagangai"
+  },
+  {
+   "kind": "District",
+   "name": "Ramanathapuram",
+   "id": "District:ramanathapuram"
+  },
+  {
+   "kind": "District",
+   "name": "Pudukkottai",
+   "id": "District:pudukkottai"
+  },
+  {
+   "kind": "Scheme",
+   "name": "Tamil Nadu Agricultural Modernization and Water Bodies Restoration Management (IAMWARM) (Tamil Nadu)",
+   "region": "Tamil Nadu",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:tamil nadu agricultural modernization and water bodies restoration management (iamwarm) (tamil nadu)"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Paddy SRI: 100% subsidy (or) Rs.6,000/- [All farmers through Water Users’ Association in the respective phase I (2007-08), Phase II (2008-09), Phase III (2009-10)]",
+   "id": "Benefit:paddy sri: 100% subsidy (or) rs.6,000/- [all farmers through water users’ association in the respective phase i (2007-08), phase ii (2008-09), phase iii (2009-10)]"
+  },
+  {
+   "kind": "Item",
+   "name": "Paddy SRI",
+   "id": "Item:paddy sri"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "All farmers through Water Users’ Association in the respective phase I (2007-08), Phase II (2008-09), Phase III (2009-10)",
+   "id": "Eligibility:all farmers through water users’ association in the respective phase i (2007-08), phase ii (2008-09), phase iii (2009-10)"
+  },
+  {
+   "kind": "Scheme",
+   "name": "Seed Village Scheme (Tamil Nadu)",
+   "region": "Tamil Nadu",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:seed village scheme (tamil nadu)"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Paddy seeds: 50% cost [All farmers in the State]",
+   "id": "Benefit:paddy seeds: 50% cost [all farmers in the state]"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Training on seed production: 50% cost [Farmers who receive seeds from the department]",
+   "id": "Benefit:training on seed production: 50% cost [farmers who receive seeds from the department]"
+  },
+  {
+   "kind": "Item",
+   "name": "Training on seed production",
+   "id": "Item:training on seed production"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Storage Bin (20 qtl): Rs.3000/-",
+   "id": "Benefit:storage bin (20 qtl): rs.3000/-"
+  },
+  {
+   "kind": "Item",
+   "name": "Storage Bin (20 qtl)",
+   "id": "Item:storage bin (20 qtl)"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Storage Bin (10 qtl): Rs.1500/-",
+   "id": "Benefit:storage bin (10 qtl): rs.1500/-"
+  },
+  {
+   "kind": "Item",
+   "name": "Storage Bin (10 qtl)",
+   "id": "Item:storage bin (10 qtl)"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Storage Bin (20 qtl): Rs.2000/-",
+   "id": "Benefit:storage bin (20 qtl): rs.2000/-"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Storage Bin (10 qtl): Rs.1000/-",
+   "id": "Benefit:storage bin (10 qtl): rs.1000/-"
+  },
+  {
+   "kind": "Item",
+   "name": "Storage Bin",
+   "id": "Item:storage bin"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "All the farmers in the State who are willing to produce quality seeds from their lands for their own use and for distribution to other farmers",
+   "id": "Eligibility:all the farmers in the state who are willing to produce quality seeds from their lands for their own use and for distribution to other farmers"
+  },
+  {
+   "kind": "Scheme",
+   "name": "National Food Security Mission - Rice (NFSM) (Tamil Nadu)",
+   "region": "Tamil Nadu",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:national food security mission - rice (nfsm) (tamil nadu)"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Demonstration on improved package of practice: Rs.2500/- Demo of 0.4 ha or 50% cost whichever is less",
+   "id": "Benefit:demonstration on improved package of practice: rs.2500/- demo of 0.4 ha or 50% cost whichever is less"
+  },
+  {
+   "kind": "Item",
+   "name": "Demonstration on improved package of practice",
+   "id": "Item:demonstration on improved package of practice"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Demonstration on SRI: Rs.3000/- Demo of 0.4 ha or 50% cost whichever is less",
+   "id": "Benefit:demonstration on sri: rs.3000/- demo of 0.4 ha or 50% cost whichever is less"
+  },
+  {
+   "kind": "Item",
+   "name": "Demonstration on SRI",
+   "id": "Item:demonstration on sri"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Demonstration on Hybrid rice technology: Rs.3000/- demo of 0.4 ha or 50% cost whichever is less",
+   "id": "Benefit:demonstration on hybrid rice technology: rs.3000/- demo of 0.4 ha or 50% cost whichever is less"
+  },
+  {
+   "kind": "Item",
+   "name": "Demonstration on Hybrid rice technology",
+   "id": "Item:demonstration on hybrid rice technology"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Production incentive Hybrid rice seeds: Rs.1000/-qtl",
+   "id": "Benefit:production incentive hybrid rice seeds: rs.1000/-qtl"
+  },
+  {
+   "kind": "Item",
+   "name": "Production incentive Hybrid rice seeds",
+   "id": "Item:production incentive hybrid rice seeds"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Distribution subsidy of Hybrid rice seeds: Rs.2000/-qtl or 50% cost whichever is less",
+   "id": "Benefit:distribution subsidy of hybrid rice seeds: rs.2000/-qtl or 50% cost whichever is less"
+  },
+  {
+   "kind": "Item",
+   "name": "Distribution subsidy of Hybrid rice seeds",
+   "id": "Item:distribution subsidy of hybrid rice seeds"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Incentives for Micro Nutrients: Rs.500/-ha or 50% cost whichever is less",
+   "id": "Benefit:incentives for micro nutrients: rs.500/-ha or 50% cost whichever is less"
+  },
+  {
+   "kind": "Item",
+   "name": "Incentives for Micro Nutrients",
+   "id": "Item:incentives for micro nutrients"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Incentives for Conoweeder and other Farm Implements: Rs.3000/- implement per farmer or 50% cost whichever is less",
+   "id": "Benefit:incentives for conoweeder and other farm implements: rs.3000/- implement per farmer or 50% cost whichever is less"
+  },
+  {
+   "kind": "Item",
+   "name": "Incentives for Conoweeder and other Farm Implements",
+   "id": "Item:incentives for conoweeder and other farm implements"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Plant Protection Chemicals and Bio-Pesticides: 50% subsidy or Rs.500/- ha whichever is less",
+   "id": "Benefit:plant protection chemicals and bio-pesticides: 50% subsidy or rs.500/- ha whichever is less"
+  },
+  {
+   "kind": "Item",
+   "name": "Plant Protection Chemicals and Bio-Pesticides",
+   "id": "Item:plant protection chemicals and bio-pesticides"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Distribution of Transplanter: Rs.70,000/-(or) 50% cost whichever is less",
+   "id": "Benefit:distribution of transplanter: rs.70,000/-(or) 50% cost whichever is less"
+  },
+  {
+   "kind": "Item",
+   "name": "Distribution of Transplanter",
+   "id": "Item:distribution of transplanter"
+  },
+  {
+   "kind": "Item",
+   "name": "Hybrid rice seeds",
+   "id": "Item:hybrid rice seeds"
+  },
+  {
+   "kind": "Item",
+   "name": "Micro Nutrients",
+   "id": "Item:micro nutrients"
+  },
+  {
+   "kind": "Item",
+   "name": "Plant Protection Chemicals",
+   "id": "Item:plant protection chemicals"
+  },
+  {
+   "kind": "Item",
+   "name": "Transplanter",
+   "id": "Item:transplanter"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "All farmers in the National Food Security Mission Rice districts",
+   "id": "Eligibility:all farmers in the national food security mission rice districts"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "33% of the allocation to SF / MF / Women farmers",
+   "id": "Eligibility:33% of the allocation to sf / mf / women farmers"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "16% of the total allocation to SC farmers and 8% to ST farmers",
+   "id": "Eligibility:16% of the total allocation to sc farmers and 8% to st farmers"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "Assistance limited to five hectare per farmer",
+   "id": "Eligibility:assistance limited to five hectare per farmer"
+  },
+  {
+   "kind": "Scheme",
+   "name": "Agricultural Mechanisation Programme (Tamil Nadu)",
+   "region": "Tamil Nadu",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:agricultural mechanisation programme (tamil nadu)"
+  },
+  {
+   "kind": "Category",
+   "name": "Farm Mechanization",
+   "id": "Category:farm mechanization"
+  },
+  {
+   "kind": "Officer",
+   "name": "Assistant Executive Engineer, AED (Revenue Division)",
+   "id": "Officer:assistant executive engineer, aed (revenue division)"
+  },
+  {
+   "kind": "Officer",
+   "name": "Executive Engineer, AED (District)",
+   "id": "Officer:executive engineer, aed (district)"
+  },
+  {
+   "kind": "Officer",
+   "name": "Superintending Engineer, AED (Region)",
+   "id": "Officer:superintending engineer, aed (region)"
+  },
+  {
+   "kind": "Officer",
+   "name": "Chief Engineer, Agricultural Engineering Department, Nandanam, Chennai-35, Phone 2435 2686 , 2435 2622",
+   "id": "Officer:chief engineer, agricultural engineering department, nandanam, chennai-35, phone 2435 2686 , 2435 2622"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Agricultural Machinery: 25% of the cost of machinery / implements or the ceiling limit prescribed by Government of India for each machinery / implement, whichever is less",
+   "id": "Benefit:agricultural machinery: 25% of the cost of machinery / implements or the ceiling limit prescribed by government of india for each machinery / implement, whichever is less"
+  },
+  {
+   "kind": "Item",
+   "name": "Agricultural Machinery",
+   "id": "Item:agricultural machinery"
+  },
+  {
+   "kind": "Item",
+   "name": "Tractors",
+   "id": "Item:tractors"
+  },
+  {
+   "kind": "Item",
+   "name": "Power Tillers",
+   "id": "Item:power tillers"
+  },
+  {
+   "kind": "Item",
+   "name": "Self propelled Paddy Transplanters",
+   "id": "Item:self propelled paddy transplanters"
+  },
+  {
+   "kind": "Item",
+   "name": "Self propelled paddy reapers",
+   "id": "Item:self propelled paddy reapers"
+  },
+  {
+   "kind": "Item",
+   "name": "Rotavator",
+   "id": "Item:rotavator"
+  },
+  {
+   "kind": "Item",
+   "name": "Cultivator",
+   "id": "Item:cultivator"
+  },
+  {
+   "kind": "Item",
+   "name": "Disc Plough",
+   "id": "Item:disc plough"
+  },
+  {
+   "kind": "Item",
+   "name": "Chisel Plough",
+   "id": "Item:chisel plough"
+  },
+  {
+   "kind": "Organisation",
+   "name": "Agricultural Engineering Department",
+   "id": "Organisation:agricultural engineering department"
+  },
+  {
+   "kind": "District",
+   "name": "All Districts",
+   "id": "District:all districts"
+  },
+  {
+   "kind": "Scheme",
+   "name": "Land Development Scheme (Tamil Nadu)",
+   "region": "Tamil Nadu",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:land development scheme (tamil nadu)"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Tractor: 265 Rs. per hour- With Diesel",
+   "id": "Benefit:tractor: 265 rs. per hour- with diesel"
+  },
+  {
+   "kind": "Item",
+   "name": "Tractor",
+   "id": "Item:tractor"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Bulldozer: 670 Rs. per hour- With Diesel",
+   "id": "Benefit:bulldozer: 670 rs. per hour- with diesel"
+  },
+  {
+   "kind": "Item",
+   "name": "Bulldozer",
+   "id": "Item:bulldozer"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Tractor mounted Combine Harvester: 780 Rs. per hour- With Diesel",
+   "id": "Benefit:tractor mounted combine harvester: 780 rs. per hour- with diesel"
+  },
+  {
+   "kind": "Item",
+   "name": "Tractor mounted Combine Harvester",
+   "id": "Item:tractor mounted combine harvester"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Class crop Tiger Combine Harvesters rubber track type: 1130 Rs. per hour- With Diesel",
+   "id": "Benefit:class crop tiger combine harvesters rubber track type: 1130 rs. per hour- with diesel"
+  },
+  {
+   "kind": "Item",
+   "name": "Class crop Tiger Combine Harvesters rubber track type",
+   "id": "Item:class crop tiger combine harvesters rubber track type"
+  },
+  {
+   "kind": "Item",
+   "name": "Combine Harvester",
+   "id": "Item:combine harvester"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "Farmers of all categories",
+   "id": "Eligibility:farmers of all categories"
+  },
+  {
+   "kind": "Scheme",
+   "name": "National Agriculture Development Programme (NADP) (Tamil Nadu)",
+   "region": "Tamil Nadu",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:national agriculture development programme (nadp) (tamil nadu)"
+  },
+  {
+   "kind": "Benefit",
+   "name": "newly developed agricultural implements: 50% subsidy assistance",
+   "id": "Benefit:newly developed agricultural implements: 50% subsidy assistance"
+  },
+  {
+   "kind": "Item",
+   "name": "newly developed agricultural implements",
+   "id": "Item:newly developed agricultural implements"
+  },
+  {
+   "kind": "Benefit",
+   "name": "conventional machinery / implements: 25% subsidy assistance",
+   "id": "Benefit:conventional machinery / implements: 25% subsidy assistance"
+  },
+  {
+   "kind": "Item",
+   "name": "conventional machinery / implements",
+   "id": "Item:conventional machinery / implements"
+  },
+  {
+   "kind": "Item",
+   "name": "Agricultural Mechanisation",
+   "id": "Item:agricultural mechanisation"
+  },
+  {
+   "kind": "Item",
+   "name": "Dry Land Development",
+   "id": "Item:dry land development"
+  },
+  {
+   "kind": "Item",
+   "name": "Land resources inventory",
+   "id": "Item:land resources inventory"
+  },
+  {
+   "kind": "Item",
+   "name": "GIS data base",
+   "id": "Item:gis data base"
+  },
+  {
+   "kind": "Scheme",
+   "name": "Rain Water Harvesting and Runoff Management Programme (including NABARD assisted) (Tamil Nadu)",
+   "region": "Tamil Nadu",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Community works: 100% grant [on cost of works taken up in community lands]",
+   "id": "Benefit:community works: 100% grant [on cost of works taken up in community lands]"
+  },
+  {
+   "kind": "Item",
+   "name": "Community works",
+   "id": "Item:community works"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Community works: 10% [beneficiary contribution in cash for community lands]",
+   "id": "Benefit:community works: 10% [beneficiary contribution in cash for community lands]"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Community works: 5% [beneficiary contribution in cash for SC/ST in community lands]",
+   "id": "Benefit:community works: 5% [beneficiary contribution in cash for sc/st in community lands]"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Patta lands works: 90% subsidy [on cost of works in patta lands]",
+   "id": "Benefit:patta lands works: 90% subsidy [on cost of works in patta lands]"
+  },
+  {
+   "kind": "Item",
+   "name": "Patta lands works",
+   "id": "Item:patta lands works"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Patta lands works: 10% [beneficiary share for patta lands]",
+   "id": "Benefit:patta lands works: 10% [beneficiary share for patta lands]"
+  },
+  {
+   "kind": "Item",
+   "name": "Percolation ponds",
+   "id": "Item:percolation ponds"
+  },
+  {
+   "kind": "Item",
+   "name": "Check dams",
+   "id": "Item:check dams"
+  },
+  {
+   "kind": "Item",
+   "name": "Farm Ponds",
+   "id": "Item:farm ponds"
+  },
+  {
+   "kind": "Item",
+   "name": "Unused wells rejuvenation",
+   "id": "Item:unused wells rejuvenation"
+  },
+  {
+   "kind": "Item",
+   "name": "Village tanks",
+   "id": "Item:village tanks"
+  },
+  {
+   "kind": "Item",
+   "name": "Ooranies",
+   "id": "Item:ooranies"
+  },
+  {
+   "kind": "Organisation",
+   "name": "NABARD",
+   "id": "Organisation:nabard"
+  },
+  {
+   "kind": "District",
+   "name": "Kanchipuram",
+   "id": "District:kanchipuram"
+  },
+  {
+   "kind": "District",
+   "name": "Thiruvallur",
+   "id": "District:thiruvallur"
+  },
+  {
+   "kind": "District",
+   "name": "Villupuram",
+   "id": "District:villupuram"
+  },
+  {
+   "kind": "District",
+   "name": "Cuddalore",
+   "id": "District:cuddalore"
+  },
+  {
+   "kind": "District",
+   "name": "Vellore",
+   "id": "District:vellore"
+  },
+  {
+   "kind": "District",
+   "name": "Salem",
+   "id": "District:salem"
+  },
+  {
+   "kind": "District",
+   "name": "Erode",
+   "id": "District:erode"
+  },
+  {
+   "kind": "District",
+   "name": "Namakkal",
+   "id": "District:namakkal"
+  },
+  {
+   "kind": "District",
+   "name": "Trichy",
+   "id": "District:trichy"
+  },
+  {
+   "kind": "District",
+   "name": "Perambalur",
+   "id": "District:perambalur"
+  },
+  {
+   "kind": "District",
+   "name": "Karur",
+   "id": "District:karur"
+  },
+  {
+   "kind": "District",
+   "name": "Dindigul",
+   "id": "District:dindigul"
+  },
+  {
+   "kind": "District",
+   "name": "Theni",
+   "id": "District:theni"
+  },
+  {
+   "kind": "District",
+   "name": "Virudhunagar",
+   "id": "District:virudhunagar"
+  },
+  {
+   "kind": "District",
+   "name": "Thoothukudi",
+   "id": "District:thoothukudi"
+  },
+  {
+   "kind": "District",
+   "name": "Coimbatore",
+   "id": "District:coimbatore"
+  },
+  {
+   "kind": "Scheme",
+   "name": "Replacement of Old Pumpsets with New Pumpsets (Tamil Nadu)",
+   "region": "Tamil Nadu",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Pumpset below 5 HP: Rs.3500 or 50% of the cost of the pump set Whichever is less [For SC/ST Farmers]",
+   "id": "Benefit:pumpset below 5 hp: rs.3500 or 50% of the cost of the pump set whichever is less [for sc/st farmers]"
+  },
+  {
+   "kind": "Item",
+   "name": "Pumpset below 5 HP",
+   "id": "Item:pumpset below 5 hp"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Pumpset below 5 HP: Rs.2500 or 25% of the cost of the pump set. Whichever is less [For Other Farmers]",
+   "id": "Benefit:pumpset below 5 hp: rs.2500 or 25% of the cost of the pump set. whichever is less [for other farmers]"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Pumpset of 5 HP & above: Rs.6000 or 50% of the cost of the pump set Whichever is less [For SC/ST Farmers]",
+   "id": "Benefit:pumpset of 5 hp & above: rs.6000 or 50% of the cost of the pump set whichever is less [for sc/st farmers]"
+  },
+  {
+   "kind": "Item",
+   "name": "Pumpset of 5 HP & above",
+   "id": "Item:pumpset of 5 hp & above"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Pumpset of 5 HP & above: Rs.5000 or 25% of the cost of the pump set. Whichever is less [For Other Farmers]",
+   "id": "Benefit:pumpset of 5 hp & above: rs.5000 or 25% of the cost of the pump set. whichever is less [for other farmers]"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Renewal of panel and other electrical accessories: Rs.1500 or 50% of the cost of panel Whichever is less [For SC/ST Farmers]",
+   "id": "Benefit:renewal of panel and other electrical accessories: rs.1500 or 50% of the cost of panel whichever is less [for sc/st farmers]"
+  },
+  {
+   "kind": "Item",
+   "name": "Renewal of panel and other electrical accessories",
+   "id": "Item:renewal of panel and other electrical accessories"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Renewal of panel and other electrical accessories: Rs.1500 or 50% of the cost of panel Whichever is less [For Other Farmers]",
+   "id": "Benefit:renewal of panel and other electrical accessories: rs.1500 or 50% of the cost of panel whichever is less [for other farmers]"
+  },
+  {
+   "kind": "Item",
+   "name": "Pumpset",
+   "id": "Item:pumpset"
+  },
+  {
+   "kind": "Item",
+   "name": "Electrical accessories",
+   "id": "Item:electrical accessories"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "The farmers having agricultural wells with old, inefficient Electrical pump sets in all the districts of Tamil Nadu (except Chennai)",
+   "id": "Eligibility:the farmers having agricultural wells with old, inefficient electrical pump sets in all the districts of tamil nadu (except chennai)"
+  },
+  {
+   "kind": "Scheme",
+   "name": "Promoting SRI (System of Rice Intensification) and Conoweeder Distribution to Women Groups (Tamil Nadu)",
+   "region": "Tamil Nadu",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:promoting sri (system of rice intensification) and conoweeder distribution to women groups (tamil nadu)"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Seeds and other key inputs: Rs.800/- per ha [Farmers of all districts adopting SRI except Chennai, The Nilgiris and Kanyakumari]",
+   "id": "Benefit:seeds and other key inputs: rs.800/- per ha [farmers of all districts adopting sri except chennai, the nilgiris and kanyakumari]"
+  },
+  {
+   "kind": "Item",
+   "name": "Seeds and other key inputs",
+   "id": "Item:seeds and other key inputs"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Conoweeder and Marker: Rs.2200/- per ha [Farmers of all districts adopting SRI except Chennai, The Nilgiris and Kanyakumari]",
+   "id": "Benefit:conoweeder and marker: rs.2200/- per ha [farmers of all districts adopting sri except chennai, the nilgiris and kanyakumari]"
+  },
+  {
+   "kind": "Item",
+   "name": "Conoweeder and Marker",
+   "id": "Item:conoweeder and marker"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Conoweeders and Marker: Rs.7400/- per women group at free of cost [3000 TANWABE / SHG Women Groups of all districts except Chennai and The Nilgiris]",
+   "id": "Benefit:conoweeders and marker: rs.7400/- per women group at free of cost [3000 tanwabe / shg women groups of all districts except chennai and the nilgiris]"
+  },
+  {
+   "kind": "Item",
+   "name": "Conoweeders and Marker",
+   "id": "Item:conoweeders and marker"
+  },
+  {
+   "kind": "Item",
+   "name": "Marker",
+   "id": "Item:marker"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "Farmers adopting SRI",
+   "id": "Eligibility:farmers adopting sri"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "Women self help groups",
+   "id": "Eligibility:women self help groups"
+  },
+  {
+   "kind": "District",
+   "name": "Kanyakumari",
+   "id": "District:kanyakumari"
+  },
+  {
+   "kind": "Scheme",
+   "name": "Crop Insurance Scheme (Kerala)",
+   "region": "Kerala",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:crop insurance scheme (kerala)"
+  },
+  {
+   "kind": "Region",
+   "name": "Kerala",
+   "id": "Region:kerala"
+  },
+  {
+   "kind": "HowToApply",
+   "name": "By contacting the Agriculture department and local self government institutions",
+   "id": "HowToApply:by contacting the agriculture department and local self government institutions"
+  },
+  {
+   "kind": "Item",
+   "name": "Crop Insurance",
+   "id": "Item:crop insurance"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "Any farmer",
+   "id": "Eligibility:any farmer"
+  },
+  {
+   "kind": "Organisation",
+   "name": "State Government",
+   "id": "Organisation:state government"
+  },
+  {
+   "kind": "Organisation",
+   "name": "Agriculture Department",
+   "id": "Organisation:agriculture department"
+  },
+  {
+   "kind": "Scheme",
+   "name": "National Agricultural Insurance Scheme (NAIS) (Kerala)",
+   "region": "Kerala",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:national agricultural insurance scheme (nais) (kerala)"
+  },
+  {
+   "kind": "HowToApply",
+   "name": "By contacting the Agriculture department, local self government institutions",
+   "id": "HowToApply:by contacting the agriculture department, local self government institutions"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Coconut crop insurance: 25% share of premium [for coconut crop insurance scheme]",
+   "id": "Benefit:coconut crop insurance: 25% share of premium [for coconut crop insurance scheme]"
+  },
+  {
+   "kind": "Item",
+   "name": "Coconut crop insurance",
+   "id": "Item:coconut crop insurance"
+  },
+  {
+   "kind": "Benefit",
+   "name": "NAIS subsidy: 50% contribution [for farmers dealing with paddy, banana, tapioca, ginger, turmeric and pineapple]",
+   "id": "Benefit:nais subsidy: 50% contribution [for farmers dealing with paddy, banana, tapioca, ginger, turmeric and pineapple]"
+  },
+  {
+   "kind": "Item",
+   "name": "NAIS subsidy",
+   "id": "Item:nais subsidy"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "A Farmer dealing with the farming of paddy, banana, tapioca, ginger, turmeric and pineapple",
+   "id": "Eligibility:a farmer dealing with the farming of paddy, banana, tapioca, ginger, turmeric and pineapple"
+  },
+  {
+   "kind": "Organisation",
+   "name": "Agricultural Insurance Corporation",
+   "id": "Organisation:agricultural insurance corporation"
+  },
+  {
+   "kind": "Scheme",
+   "name": "Schemes for Integrated Pest Management System (Kerala)",
+   "region": "Kerala",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:schemes for integrated pest management system (kerala)"
+  },
+  {
+   "kind": "HowToApply",
+   "name": "By contacting the Department of Agriculture, and the concerned Panchayat",
+   "id": "HowToApply:by contacting the department of agriculture, and the concerned panchayat"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Pest surveillance system: 100% by State Government [Any farmer.]",
+   "id": "Benefit:pest surveillance system: 100% by state government [any farmer.]"
+  },
+  {
+   "kind": "Item",
+   "name": "Pest surveillance system",
+   "id": "Item:pest surveillance system"
+  },
+  {
+   "kind": "Scheme",
+   "name": "Sustainable Development of Rice Based Farming System (Kerala)",
+   "region": "Kerala",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:sustainable development of rice based farming system (kerala)"
+  },
+  {
+   "kind": "HowToApply",
+   "name": "Through Agriculture Department, Local Self Government Institutions",
+   "id": "HowToApply:through agriculture department, local self government institutions"
+  },
+  {
+   "kind": "Item",
+   "name": "Rice farming",
+   "id": "Item:rice farming"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "Any farmer engaged in cultivation of rice",
+   "id": "Eligibility:any farmer engaged in cultivation of rice"
+  },
+  {
+   "kind": "Scheme",
+   "name": "Rashtriya Krishi Vikas Yojana (RKVY) (Kerala)",
+   "region": "Kerala",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:rashtriya krishi vikas yojana (rkvy) (kerala)"
+  },
+  {
+   "kind": "HowToApply",
+   "name": "Through the Agriculture Department and Local Self Governments",
+   "id": "HowToApply:through the agriculture department and local self governments"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Funding: 100% Grant",
+   "id": "Benefit:funding: 100% grant"
+  },
+  {
+   "kind": "Item",
+   "name": "Funding",
+   "id": "Item:funding"
+  },
+  {
+   "kind": "Item",
+   "name": "Agriculture plans",
+   "id": "Item:agriculture plans"
+  },
+  {
+   "kind": "Item",
+   "name": "Public investment",
+   "id": "Item:public investment"
+  },
+  {
+   "kind": "Item",
+   "name": "Incentives",
+   "id": "Item:incentives"
+  },
+  {
+   "kind": "Item",
+   "name": "Material",
+   "id": "Item:material"
+  },
+  {
+   "kind": "Item",
+   "name": "Loan",
+   "id": "Item:loan"
+  },
+  {
+   "kind": "Item",
+   "name": "Subsidy",
+   "id": "Item:subsidy"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "The Department of Agriculture has to prepare Agriculture plans based on the guidelines of the Planning Commission",
+   "id": "Eligibility:the department of agriculture has to prepare agriculture plans based on the guidelines of the planning commission"
+  },
+  {
+   "kind": "Organisation",
+   "name": "Central Government",
+   "id": "Organisation:central government"
+  },
+  {
+   "kind": "Scheme",
+   "name": "Schemes under Macro Management - Rice Development (Kerala)",
+   "region": "Kerala",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:schemes under macro management - rice development (kerala)"
+  },
+  {
+   "kind": "Item",
+   "name": "Seed production programmes",
+   "id": "Item:seed production programmes"
+  },
+  {
+   "kind": "Item",
+   "name": "Land and other infrastructure development",
+   "id": "Item:land and other infrastructure development"
+  },
+  {
+   "kind": "Item",
+   "name": "Assistance for purchase of HYV seed",
+   "id": "Item:assistance for purchase of hyv seed"
+  },
+  {
+   "kind": "Item",
+   "name": "Assistance for soil ameliorants",
+   "id": "Item:assistance for soil ameliorants"
+  },
+  {
+   "kind": "Item",
+   "name": "Plant protection in rice",
+   "id": "Item:plant protection in rice"
+  },
+  {
+   "kind": "Item",
+   "name": "Promotion of INM in rice",
+   "id": "Item:promotion of inm in rice"
+  },
+  {
+   "kind": "Item",
+   "name": "Assistance for seedicides",
+   "id": "Item:assistance for seedicides"
+  },
+  {
+   "kind": "Scheme",
+   "name": "Rashtriya Krishi Vikas Yojana (RKVY) (Karnataka)",
+   "region": "Karnataka",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:rashtriya krishi vikas yojana (rkvy) (karnataka)"
+  },
+  {
+   "kind": "Region",
+   "name": "Karnataka",
+   "id": "Region:karnataka"
+  },
+  {
+   "kind": "HowToApply",
+   "name": "Contact Ministry of Agriculture or concerned State Agriculture Departments http://agricoop.nic.in/Rkvy/Rkvyfinal-1.pdf",
+   "id": "HowToApply:contact ministry of agriculture or concerned state agriculture departments http://agricoop.nic.in/rkvy/rkvyfinal-1.pdf"
+  },
+  {
+   "kind": "Organisation",
+   "name": "Ministry of Agriculture",
+   "id": "Organisation:ministry of agriculture"
+  },
+  {
+   "kind": "Organisation",
+   "name": "State Agriculture Departments",
+   "id": "Organisation:state agriculture departments"
+  },
+  {
+   "kind": "Scheme",
+   "name": "National Agricultural Insurance Scheme (NAIS) (Karnataka)",
+   "region": "Karnataka",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:national agricultural insurance scheme (nais) (karnataka)"
+  },
+  {
+   "kind": "HowToApply",
+   "name": "The scheme can be availed by contacting the Department of Agriculture and Cooperation or local self government institutions http://des.kar.nic.in/cis/Guidelines.pdf",
+   "id": "HowToApply:the scheme can be availed by contacting the department of agriculture and cooperation or local self government institutions http://des.kar.nic.in/cis/guidelines.pdf"
+  },
+  {
+   "kind": "Item",
+   "name": "insurance coverage",
+   "id": "Item:insurance coverage"
+  },
+  {
+   "kind": "Item",
+   "name": "financial support",
+   "id": "Item:financial support"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "Farmers growing notified crops",
+   "id": "Eligibility:farmers growing notified crops"
+  },
+  {
+   "kind": "Organisation",
+   "name": "Department of Agriculture and Cooperation",
+   "id": "Organisation:department of agriculture and cooperation"
+  },
+  {
+   "kind": "Organisation",
+   "name": "local self government institutions",
+   "id": "Organisation:local self government institutions"
+  },
+  {
+   "kind": "Scheme",
+   "name": "Minikit Programme for Rice (Karnataka)",
+   "region": "Karnataka",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:minikit programme for rice (karnataka)"
+  },
+  {
+   "kind": "HowToApply",
+   "name": "The benefits of the scheme reach the farmers through State Departments of Agriculture. http://agricoop.nic.in/dacdivision/crop1.htm#d2",
+   "id": "HowToApply:the benefits of the scheme reach the farmers through state departments of agriculture. http://agricoop.nic.in/dacdivision/crop1.htm#d2"
+  },
+  {
+   "kind": "Item",
+   "name": "hybrid varieties",
+   "id": "Item:hybrid varieties"
+  },
+  {
+   "kind": "Item",
+   "name": "high yielding varieties",
+   "id": "Item:high yielding varieties"
+  },
+  {
+   "kind": "Organisation",
+   "name": "State Departments of Agriculture",
+   "id": "Organisation:state departments of agriculture"
+  },
+  {
+   "kind": "Scheme",
+   "name": "Promotion of Integrated Pest Management (Karnataka)",
+   "region": "Karnataka",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:promotion of integrated pest management (karnataka)"
+  },
+  {
+   "kind": "HowToApply",
+   "name": "Persons to be contacted The Plant Protection Adviser Directorate of Plant Protection, Quarantine & Storage, Govt. of the India, N.H. IV, Faridabd-121001 (Haryana), Fax No. 0129-5412125, PH. No. 01295413985 01295413985 http://agricoop.nic.in/dacdivisi n/pp1.htm",
+   "id": "HowToApply:persons to be contacted the plant protection adviser directorate of plant protection, quarantine & storage, govt. of the india, n.h. iv, faridabd-121001 (haryana), fax no. 0129-5412125, ph. no. 01295413985 01295413985 http://agricoop.nic.in/dacdivisi n/pp1.htm"
+  },
+  {
+   "kind": "Item",
+   "name": "Integrated Pest Management",
+   "id": "Item:integrated pest management"
+  },
+  {
+   "kind": "Item",
+   "name": "Bio pesticides",
+   "id": "Item:bio pesticides"
+  },
+  {
+   "kind": "Organisation",
+   "name": "Directorate of Plant Protection, Quarantine & Storage, Govt. of India",
+   "id": "Organisation:directorate of plant protection, quarantine & storage, govt. of india"
+  },
+  {
+   "kind": "District",
+   "name": "21 States",
+   "id": "District:21 states"
+  },
+  {
+   "kind": "District",
+   "name": "one Union Territory",
+   "id": "District:one union territory"
+  },
+  {
+   "kind": "Scheme",
+   "name": "Gramin Bhandaran Yojna (Karnataka)",
+   "region": "Karnataka",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:gramin bhandaran yojna (karnataka)"
+  },
+  {
+   "kind": "HowToApply",
+   "name": "This scheme can be availed by a group of financial institutions/banks listed under the scheme. http://agmarknet.nic.in/amrscheme/rural head.htm",
+   "id": "HowToApply:this scheme can be availed by a group of financial institutions/banks listed under the scheme. http://agmarknet.nic.in/amrscheme/rural head.htm"
+  },
+  {
+   "kind": "Item",
+   "name": "Storage capacity",
+   "id": "Item:storage capacity"
+  },
+  {
+   "kind": "Item",
+   "name": "Pledge financing",
+   "id": "Item:pledge financing"
+  },
+  {
+   "kind": "Item",
+   "name": "Marketing credit",
+   "id": "Item:marketing credit"
+  },
+  {
+   "kind": "Organisation",
+   "name": "Financial institutions",
+   "id": "Organisation:financial institutions"
+  },
+  {
+   "kind": "Organisation",
+   "name": "Banks",
+   "id": "Organisation:banks"
+  },
+  {
+   "kind": "Scheme",
+   "name": "Pledge Loan Scheme (Karnataka)",
+   "region": "Karnataka",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:pledge loan scheme (karnataka)"
+  },
+  {
+   "kind": "HowToApply",
+   "name": "http://maratavahini.kar.nic.in/apmc_eng/e_schemes.htm",
+   "id": "HowToApply:http://maratavahini.kar.nic.in/apmc_eng/e_schemes.htm"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Loan: Rs. 50,000-00 or 60% of the value of the agricultural produce",
+   "id": "Benefit:loan: rs. 50,000-00 or 60% of the value of the agricultural produce"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Interest free period: 30 days",
+   "id": "Benefit:interest free period: 30 days"
+  },
+  {
+   "kind": "Item",
+   "name": "Interest free period",
+   "id": "Item:interest free period"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Interest rate: 8% for the next two months",
+   "id": "Benefit:interest rate: 8% for the next two months"
+  },
+  {
+   "kind": "Item",
+   "name": "Interest rate",
+   "id": "Item:interest rate"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Interest rate: 12.5% for the next two months",
+   "id": "Benefit:interest rate: 12.5% for the next two months"
+  },
+  {
+   "kind": "Item",
+   "name": "Interest rates",
+   "id": "Item:interest rates"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "Farmers can pledge their agricultural produce for loans",
+   "id": "Eligibility:farmers can pledge their agricultural produce for loans"
+  },
+  {
+   "kind": "District",
+   "name": "132 markets of the State",
+   "id": "District:132 markets of the state"
+  },
+  {
+   "kind": "Scheme",
+   "name": "Institutional Credit Facilities (Central)",
+   "region": "Central",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:institutional credit facilities (central)"
+  },
+  {
+   "kind": "Region",
+   "name": "Central",
+   "id": "Region:central"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Kisan Credit Card: Rs. 3000/- [All agriculture clients having good track record for the last two years.]",
+   "id": "Benefit:kisan credit card: rs. 3000/- [all agriculture clients having good track record for the last two years.]"
+  },
+  {
+   "kind": "Item",
+   "name": "Kisan Credit Card",
+   "id": "Item:kisan credit card"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Personal insurance against death: Rs. 50,000 [All categories of farmers.]",
+   "id": "Benefit:personal insurance against death: rs. 50,000 [all categories of farmers.]"
+  },
+  {
+   "kind": "Item",
+   "name": "Personal insurance against death",
+   "id": "Item:personal insurance against death"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Personal insurance against permanent disability: Rs. 25,000 [All categories of farmers.]",
+   "id": "Benefit:personal insurance against permanent disability: rs. 25,000 [all categories of farmers.]"
+  },
+  {
+   "kind": "Item",
+   "name": "Personal insurance against permanent disability",
+   "id": "Item:personal insurance against permanent disability"
+  },
+  {
+   "kind": "Item",
+   "name": "Crop Loan",
+   "id": "Item:crop loan"
+  },
+  {
+   "kind": "Item",
+   "name": "Produce Marketing Loan",
+   "id": "Item:produce marketing loan"
+  },
+  {
+   "kind": "Item",
+   "name": "Agricultural Term Loan",
+   "id": "Item:agricultural term loan"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "All categories of farmers are eligible for Crop Loan",
+   "id": "Eligibility:all categories of farmers are eligible for crop loan"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "All categories of farmers are eligible for Produce Marketing Loan",
+   "id": "Eligibility:all categories of farmers are eligible for produce marketing loan"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "All agriculture clients having good track record for the last two years are eligible for Kisan Credit Card Scheme",
+   "id": "Eligibility:all agriculture clients having good track record for the last two years are eligible for kisan credit card scheme"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "All categories of farmers (small/medium and agricultural labourers) are eligible for Agricultural Term Loan",
+   "id": "Eligibility:all categories of farmers (small/medium and agricultural labourers) are eligible for agricultural term loan"
+  },
+  {
+   "kind": "Organisation",
+   "name": "Co-operatives",
+   "id": "Organisation:co-operatives"
+  },
+  {
+   "kind": "Organisation",
+   "name": "Commercial Banks",
+   "id": "Organisation:commercial banks"
+  },
+  {
+   "kind": "Organisation",
+   "name": "Regional Rural Banks",
+   "id": "Organisation:regional rural banks"
+  },
+  {
+   "kind": "Scheme",
+   "name": "Integrated Cereal Development Programme (ICDP) - Rice (Central)",
+   "region": "Central",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:integrated cereal development programme (icdp) - rice (central)"
+  },
+  {
+   "kind": "HowToApply",
+   "name": "Selection of beneficiaries to be done through recommendation of District Agriculture Officer",
+   "id": "HowToApply:selection of beneficiaries to be done through recommendation of district agriculture officer"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Subsidy: 25% of the cost or the present subsidy level approved under the schemes, whichever is lower [per farmer or per activity]",
+   "id": "Benefit:subsidy: 25% of the cost or the present subsidy level approved under the schemes, whichever is lower [per farmer or per activity]"
+  },
+  {
+   "kind": "Item",
+   "name": "Field Demonstration",
+   "id": "Item:field demonstration"
+  },
+  {
+   "kind": "Item",
+   "name": "Farmers Field School",
+   "id": "Item:farmers field school"
+  },
+  {
+   "kind": "Item",
+   "name": "IPM Demonstration",
+   "id": "Item:ipm demonstration"
+  },
+  {
+   "kind": "Item",
+   "name": "Seed Distribution",
+   "id": "Item:seed distribution"
+  },
+  {
+   "kind": "Item",
+   "name": "Farmers Training",
+   "id": "Item:farmers training"
+  },
+  {
+   "kind": "Item",
+   "name": "Sprayer P.P. Equipment",
+   "id": "Item:sprayer p.p. equipment"
+  },
+  {
+   "kind": "Item",
+   "name": "Hand Tool",
+   "id": "Item:hand tool"
+  },
+  {
+   "kind": "Item",
+   "name": "Farm Implements",
+   "id": "Item:farm implements"
+  },
+  {
+   "kind": "Item",
+   "name": "Power Tiller",
+   "id": "Item:power tiller"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "All Categories of Farmers",
+   "id": "Eligibility:all categories of farmers"
+  },
+  {
+   "kind": "Scheme",
+   "name": "Minikit Programme for Rice (Central)",
+   "region": "Central",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:minikit programme for rice (central)"
+  },
+  {
+   "kind": "HowToApply",
+   "name": "The benefits of the scheme reach the farmers through State Departments of Agriculture",
+   "id": "HowToApply:the benefits of the scheme reach the farmers through state departments of agriculture"
+  },
+  {
+   "kind": "Item",
+   "name": "Hybrid seeds",
+   "id": "Item:hybrid seeds"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "All states are eligible to avail this scheme",
+   "id": "Eligibility:all states are eligible to avail this scheme"
+  },
+  {
+   "kind": "Organisation",
+   "name": "Department of Agriculture & Cooperation",
+   "id": "Organisation:department of agriculture & cooperation"
+  },
+  {
+   "kind": "Scheme",
+   "name": "Minimum Support Price Scheme (MSP) (Central)",
+   "region": "Central",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:minimum support price scheme (msp) (central)"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Paddy (Common): 1000",
+   "id": "Benefit:paddy (common): 1000"
+  },
+  {
+   "kind": "Item",
+   "name": "Paddy (Common)",
+   "id": "Item:paddy (common)"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Paddy (Grade 'A'): 1030",
+   "id": "Benefit:paddy (grade 'a'): 1030"
+  },
+  {
+   "kind": "Item",
+   "name": "Paddy (Grade 'A')",
+   "id": "Item:paddy (grade 'a')"
+  },
+  {
+   "kind": "Item",
+   "name": "Paddy",
+   "id": "Item:paddy"
+  },
+  {
+   "kind": "Organisation",
+   "name": "National Agricultural Co-operative Marketing Federation - NAFED",
+   "id": "Organisation:national agricultural co-operative marketing federation - nafed"
+  },
+  {
+   "kind": "Scheme",
+   "name": "National Agricultural Insurance Scheme (NAIS) (Central)",
+   "region": "Central",
+   "source": "https://agritech.tnau.ac.in/expert_system/paddy/Schemes.html",
+   "id": "Scheme:national agricultural insurance scheme (nais) (central)"
+  },
+  {
+   "kind": "Benefit",
+   "name": "Insurance coverage: 50 percent [small and marginal farmers]",
+   "id": "Benefit:insurance coverage: 50 percent [small and marginal farmers]"
+  },
+  {
+   "kind": "Eligibility",
+   "name": "Available to all farmers loanee and non-loanee both irrespective of the size of their holding",
+   "id": "Eligibility:available to all farmers loanee and non-loanee both irrespective of the size of their holding"
+  },
+  {
+   "kind": "Organisation",
+   "name": "General Insurance Corporation of India (GIC)",
+   "id": "Organisation:general insurance corporation of india (gic)"
+  }
+ ],
+ "edges": [
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Region:tamil nadu",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Category:agriculture",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Officer:assistant agricultural officer (village)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Officer:assistant seed officer (block)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Officer:deputy agricultural officer (block)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Officer:agricultural officer (block)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Officer:assistant director of agriculture (block)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Officer:joint director of agriculture (district)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Benefit:seeds produced by farmers [all farmers who produce and supply the seeds to the department of agriculture on contract basis]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Item:seeds produced by farmers",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Benefit:certified class seeds: rs.2/- per kg of seed [preference will be given to farm women groups, farmers interest groups]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Item:certified class seeds",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Item:seeds",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Group:all farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Group:women farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Group:small and marginal farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Group:sc/st farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Group:women self help groups",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Eligibility:all farmers who produce and supply the seeds to the department of agriculture on contract basis are eligible to enroll and register their seed farms under this programme",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Eligibility:preference will be given to farm women groups, farmers interest groups",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Eligibility:the required source seed will be supplied by the department of agriculture through the agricultural extension centres on payment",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Eligibility:the farmers should follow the guidelines given by the field level functionaries / seed certification officers to maintain the quality",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:seed multiplication scheme of paddy (quality seed production) (tamil nadu)",
+   "target": "Organisation:department of agriculture",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Benefit:seeds produced by farmers [all farmers who produce and supply the seeds to the department of agriculture on contract basis]",
+   "target": "Item:seeds produced by farmers",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:certified class seeds: rs.2/- per kg of seed [preference will be given to farm women groups, farmers interest groups]",
+   "target": "Item:certified class seeds",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "Region:tamil nadu",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "Category:agriculture",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "Officer:assistant agricultural officer (village)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "Officer:assistant seed officer (block)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "Officer:deputy agricultural officer (block)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "Officer:agricultural officer (block)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "Officer:assistant director of agriculture (block)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "Officer:joint director of agriculture (district)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "Benefit:paddy seeds: rs.5 per kg or 50% cost whichever is less [all farmers, preference to small/marginal women farmers and 30% flow to sc/st]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "Item:paddy seeds",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "Benefit:demonstration: rs 3000 [per demonstration of 0.4 ha each]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "Item:demonstration",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "Benefit:training: rs.17,000 [30 farmers per training]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "Item:training",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "Item:conoweeder",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "Group:all farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "Group:small and marginal farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "Group:women farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "Group:sc/st farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "Eligibility:all farmers are eligible to avail the subsidy under this scheme",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "Eligibility:preference will be given to small/marginal women farmers and 30% flow will be assured to sc/st",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "Eligibility:this scheme is in operation in all the districts of the state except chennai, the nilgiris and nfsm rice implementing districts of nagapattinam, tiruvarur, sivagangai, ramanathapuram and pudukkottai",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "District:chennai",
+   "key": "NOT_IN"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "District:the nilgiris",
+   "key": "NOT_IN"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "District:nagapattinam",
+   "key": "NOT_IN"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "District:tiruvarur",
+   "key": "NOT_IN"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "District:sivagangai",
+   "key": "NOT_IN"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "District:ramanathapuram",
+   "key": "NOT_IN"
+  },
+  {
+   "source": "Scheme:cereals development programme - paddy (tamil nadu)",
+   "target": "District:pudukkottai",
+   "key": "NOT_IN"
+  },
+  {
+   "source": "Benefit:paddy seeds: rs.5 per kg or 50% cost whichever is less [all farmers, preference to small/marginal women farmers and 30% flow to sc/st]",
+   "target": "Item:paddy seeds",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:demonstration: rs 3000 [per demonstration of 0.4 ha each]",
+   "target": "Item:demonstration",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:training: rs.17,000 [30 farmers per training]",
+   "target": "Item:training",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Scheme:tamil nadu agricultural modernization and water bodies restoration management (iamwarm) (tamil nadu)",
+   "target": "Region:tamil nadu",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:tamil nadu agricultural modernization and water bodies restoration management (iamwarm) (tamil nadu)",
+   "target": "Category:agriculture",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:tamil nadu agricultural modernization and water bodies restoration management (iamwarm) (tamil nadu)",
+   "target": "Officer:assistant agricultural officer (village)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:tamil nadu agricultural modernization and water bodies restoration management (iamwarm) (tamil nadu)",
+   "target": "Officer:assistant seed officer (block)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:tamil nadu agricultural modernization and water bodies restoration management (iamwarm) (tamil nadu)",
+   "target": "Officer:deputy agricultural officer (block)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:tamil nadu agricultural modernization and water bodies restoration management (iamwarm) (tamil nadu)",
+   "target": "Officer:agricultural officer (block)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:tamil nadu agricultural modernization and water bodies restoration management (iamwarm) (tamil nadu)",
+   "target": "Officer:assistant director of agriculture (block)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:tamil nadu agricultural modernization and water bodies restoration management (iamwarm) (tamil nadu)",
+   "target": "Officer:joint director of agriculture (district)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:tamil nadu agricultural modernization and water bodies restoration management (iamwarm) (tamil nadu)",
+   "target": "Benefit:paddy sri: 100% subsidy (or) rs.6,000/- [all farmers through water users’ association in the respective phase i (2007-08), phase ii (2008-09), phase iii (2009-10)]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:tamil nadu agricultural modernization and water bodies restoration management (iamwarm) (tamil nadu)",
+   "target": "Item:paddy sri",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:tamil nadu agricultural modernization and water bodies restoration management (iamwarm) (tamil nadu)",
+   "target": "Group:all farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:tamil nadu agricultural modernization and water bodies restoration management (iamwarm) (tamil nadu)",
+   "target": "Eligibility:all farmers through water users’ association in the respective phase i (2007-08), phase ii (2008-09), phase iii (2009-10)",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Benefit:paddy sri: 100% subsidy (or) rs.6,000/- [all farmers through water users’ association in the respective phase i (2007-08), phase ii (2008-09), phase iii (2009-10)]",
+   "target": "Item:paddy sri",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Region:tamil nadu",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Category:agriculture",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Officer:assistant agricultural officer (village)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Officer:assistant seed officer (block)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Officer:deputy agricultural officer (block)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Officer:agricultural officer (block)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Officer:assistant director of agriculture (block)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Officer:joint director of agriculture (district)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Benefit:paddy seeds: 50% cost [all farmers in the state]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Item:paddy seeds",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Benefit:training on seed production: 50% cost [farmers who receive seeds from the department]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Item:training on seed production",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Benefit:storage bin (20 qtl): rs.3000/-",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Item:storage bin (20 qtl)",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Benefit:storage bin (10 qtl): rs.1500/-",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Item:storage bin (10 qtl)",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Benefit:storage bin (20 qtl): rs.2000/-",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Benefit:storage bin (10 qtl): rs.1000/-",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Item:training",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Item:storage bin",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Group:all farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Eligibility:all the farmers in the state who are willing to produce quality seeds from their lands for their own use and for distribution to other farmers",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:seed village scheme (tamil nadu)",
+   "target": "Organisation:department of agriculture",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Benefit:paddy seeds: 50% cost [all farmers in the state]",
+   "target": "Item:paddy seeds",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:training on seed production: 50% cost [farmers who receive seeds from the department]",
+   "target": "Item:training on seed production",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:storage bin (20 qtl): rs.3000/-",
+   "target": "Item:storage bin (20 qtl)",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:storage bin (10 qtl): rs.1500/-",
+   "target": "Item:storage bin (10 qtl)",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:storage bin (20 qtl): rs.2000/-",
+   "target": "Item:storage bin (20 qtl)",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:storage bin (10 qtl): rs.1000/-",
+   "target": "Item:storage bin (10 qtl)",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Region:tamil nadu",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Category:agriculture",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Officer:assistant agricultural officer (village)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Officer:assistant seed officer (block)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Officer:deputy agricultural officer (block)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Officer:agricultural officer (block)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Officer:assistant director of agriculture (block)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Officer:joint director of agriculture (district)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Benefit:demonstration on improved package of practice: rs.2500/- demo of 0.4 ha or 50% cost whichever is less",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Item:demonstration on improved package of practice",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Benefit:demonstration on sri: rs.3000/- demo of 0.4 ha or 50% cost whichever is less",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Item:demonstration on sri",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Benefit:demonstration on hybrid rice technology: rs.3000/- demo of 0.4 ha or 50% cost whichever is less",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Item:demonstration on hybrid rice technology",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Benefit:production incentive hybrid rice seeds: rs.1000/-qtl",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Item:production incentive hybrid rice seeds",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Benefit:distribution subsidy of hybrid rice seeds: rs.2000/-qtl or 50% cost whichever is less",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Item:distribution subsidy of hybrid rice seeds",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Benefit:incentives for micro nutrients: rs.500/-ha or 50% cost whichever is less",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Item:incentives for micro nutrients",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Benefit:incentives for conoweeder and other farm implements: rs.3000/- implement per farmer or 50% cost whichever is less",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Item:incentives for conoweeder and other farm implements",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Benefit:plant protection chemicals and bio-pesticides: 50% subsidy or rs.500/- ha whichever is less",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Item:plant protection chemicals and bio-pesticides",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Benefit:distribution of transplanter: rs.70,000/-(or) 50% cost whichever is less",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Item:distribution of transplanter",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Item:hybrid rice seeds",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Item:conoweeder",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Item:micro nutrients",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Item:plant protection chemicals",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Item:transplanter",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Group:all farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Group:small and marginal farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Group:women farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Group:sc/st farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Eligibility:all farmers in the national food security mission rice districts",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Eligibility:33% of the allocation to sf / mf / women farmers",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Eligibility:16% of the total allocation to sc farmers and 8% to st farmers",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "Eligibility:assistance limited to five hectare per farmer",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "District:nagapattinam",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "District:pudukkottai",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "District:ramanathapuram",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "District:sivagangai",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:national food security mission - rice (nfsm) (tamil nadu)",
+   "target": "District:tiruvarur",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Benefit:demonstration on improved package of practice: rs.2500/- demo of 0.4 ha or 50% cost whichever is less",
+   "target": "Item:demonstration on improved package of practice",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:demonstration on sri: rs.3000/- demo of 0.4 ha or 50% cost whichever is less",
+   "target": "Item:demonstration on sri",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:demonstration on hybrid rice technology: rs.3000/- demo of 0.4 ha or 50% cost whichever is less",
+   "target": "Item:demonstration on hybrid rice technology",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:production incentive hybrid rice seeds: rs.1000/-qtl",
+   "target": "Item:production incentive hybrid rice seeds",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:distribution subsidy of hybrid rice seeds: rs.2000/-qtl or 50% cost whichever is less",
+   "target": "Item:distribution subsidy of hybrid rice seeds",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:incentives for micro nutrients: rs.500/-ha or 50% cost whichever is less",
+   "target": "Item:incentives for micro nutrients",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:incentives for conoweeder and other farm implements: rs.3000/- implement per farmer or 50% cost whichever is less",
+   "target": "Item:incentives for conoweeder and other farm implements",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:plant protection chemicals and bio-pesticides: 50% subsidy or rs.500/- ha whichever is less",
+   "target": "Item:plant protection chemicals and bio-pesticides",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:distribution of transplanter: rs.70,000/-(or) 50% cost whichever is less",
+   "target": "Item:distribution of transplanter",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Scheme:agricultural mechanisation programme (tamil nadu)",
+   "target": "Region:tamil nadu",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:agricultural mechanisation programme (tamil nadu)",
+   "target": "Category:farm mechanization",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:agricultural mechanisation programme (tamil nadu)",
+   "target": "Officer:assistant executive engineer, aed (revenue division)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:agricultural mechanisation programme (tamil nadu)",
+   "target": "Officer:executive engineer, aed (district)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:agricultural mechanisation programme (tamil nadu)",
+   "target": "Officer:superintending engineer, aed (region)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:agricultural mechanisation programme (tamil nadu)",
+   "target": "Officer:chief engineer, agricultural engineering department, nandanam, chennai-35, phone 2435 2686 , 2435 2622",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:agricultural mechanisation programme (tamil nadu)",
+   "target": "Benefit:agricultural machinery: 25% of the cost of machinery / implements or the ceiling limit prescribed by government of india for each machinery / implement, whichever is less",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:agricultural mechanisation programme (tamil nadu)",
+   "target": "Item:agricultural machinery",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:agricultural mechanisation programme (tamil nadu)",
+   "target": "Item:tractors",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:agricultural mechanisation programme (tamil nadu)",
+   "target": "Item:power tillers",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:agricultural mechanisation programme (tamil nadu)",
+   "target": "Item:self propelled paddy transplanters",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:agricultural mechanisation programme (tamil nadu)",
+   "target": "Item:self propelled paddy reapers",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:agricultural mechanisation programme (tamil nadu)",
+   "target": "Item:rotavator",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:agricultural mechanisation programme (tamil nadu)",
+   "target": "Item:cultivator",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:agricultural mechanisation programme (tamil nadu)",
+   "target": "Item:disc plough",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:agricultural mechanisation programme (tamil nadu)",
+   "target": "Item:chisel plough",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:agricultural mechanisation programme (tamil nadu)",
+   "target": "Organisation:agricultural engineering department",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Scheme:agricultural mechanisation programme (tamil nadu)",
+   "target": "District:all districts",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:agricultural mechanisation programme (tamil nadu)",
+   "target": "District:chennai",
+   "key": "NOT_IN"
+  },
+  {
+   "source": "Benefit:agricultural machinery: 25% of the cost of machinery / implements or the ceiling limit prescribed by government of india for each machinery / implement, whichever is less",
+   "target": "Item:agricultural machinery",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Scheme:land development scheme (tamil nadu)",
+   "target": "Region:tamil nadu",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:land development scheme (tamil nadu)",
+   "target": "Category:farm mechanization",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:land development scheme (tamil nadu)",
+   "target": "Officer:assistant executive engineer, aed (revenue division)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:land development scheme (tamil nadu)",
+   "target": "Officer:executive engineer, aed (district)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:land development scheme (tamil nadu)",
+   "target": "Officer:superintending engineer, aed (region)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:land development scheme (tamil nadu)",
+   "target": "Officer:chief engineer, agricultural engineering department, nandanam, chennai-35, phone 2435 2686 , 2435 2622",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:land development scheme (tamil nadu)",
+   "target": "Benefit:tractor: 265 rs. per hour- with diesel",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:land development scheme (tamil nadu)",
+   "target": "Item:tractor",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:land development scheme (tamil nadu)",
+   "target": "Benefit:bulldozer: 670 rs. per hour- with diesel",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:land development scheme (tamil nadu)",
+   "target": "Item:bulldozer",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:land development scheme (tamil nadu)",
+   "target": "Benefit:tractor mounted combine harvester: 780 rs. per hour- with diesel",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:land development scheme (tamil nadu)",
+   "target": "Item:tractor mounted combine harvester",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:land development scheme (tamil nadu)",
+   "target": "Benefit:class crop tiger combine harvesters rubber track type: 1130 rs. per hour- with diesel",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:land development scheme (tamil nadu)",
+   "target": "Item:class crop tiger combine harvesters rubber track type",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:land development scheme (tamil nadu)",
+   "target": "Item:combine harvester",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:land development scheme (tamil nadu)",
+   "target": "Group:all farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:land development scheme (tamil nadu)",
+   "target": "Eligibility:farmers of all categories",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:land development scheme (tamil nadu)",
+   "target": "Organisation:agricultural engineering department",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Scheme:land development scheme (tamil nadu)",
+   "target": "District:all districts",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Benefit:tractor: 265 rs. per hour- with diesel",
+   "target": "Item:tractor",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:bulldozer: 670 rs. per hour- with diesel",
+   "target": "Item:bulldozer",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:tractor mounted combine harvester: 780 rs. per hour- with diesel",
+   "target": "Item:tractor mounted combine harvester",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:class crop tiger combine harvesters rubber track type: 1130 rs. per hour- with diesel",
+   "target": "Item:class crop tiger combine harvesters rubber track type",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Scheme:national agriculture development programme (nadp) (tamil nadu)",
+   "target": "Region:tamil nadu",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:national agriculture development programme (nadp) (tamil nadu)",
+   "target": "Category:farm mechanization",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:national agriculture development programme (nadp) (tamil nadu)",
+   "target": "Benefit:newly developed agricultural implements: 50% subsidy assistance",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:national agriculture development programme (nadp) (tamil nadu)",
+   "target": "Item:newly developed agricultural implements",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national agriculture development programme (nadp) (tamil nadu)",
+   "target": "Benefit:conventional machinery / implements: 25% subsidy assistance",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:national agriculture development programme (nadp) (tamil nadu)",
+   "target": "Item:conventional machinery / implements",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national agriculture development programme (nadp) (tamil nadu)",
+   "target": "Item:agricultural mechanisation",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national agriculture development programme (nadp) (tamil nadu)",
+   "target": "Item:dry land development",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national agriculture development programme (nadp) (tamil nadu)",
+   "target": "Item:land resources inventory",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national agriculture development programme (nadp) (tamil nadu)",
+   "target": "Item:gis data base",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national agriculture development programme (nadp) (tamil nadu)",
+   "target": "District:all districts",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:national agriculture development programme (nadp) (tamil nadu)",
+   "target": "District:chennai",
+   "key": "NOT_IN"
+  },
+  {
+   "source": "Benefit:newly developed agricultural implements: 50% subsidy assistance",
+   "target": "Item:newly developed agricultural implements",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:conventional machinery / implements: 25% subsidy assistance",
+   "target": "Item:conventional machinery / implements",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "Region:tamil nadu",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "Category:farm mechanization",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "Officer:assistant executive engineer, aed (revenue division)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "Officer:executive engineer, aed (district)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "Officer:superintending engineer, aed (region)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "Officer:chief engineer, agricultural engineering department, nandanam, chennai-35, phone 2435 2686 , 2435 2622",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "Benefit:community works: 100% grant [on cost of works taken up in community lands]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "Item:community works",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "Benefit:community works: 10% [beneficiary contribution in cash for community lands]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "Benefit:community works: 5% [beneficiary contribution in cash for sc/st in community lands]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "Benefit:patta lands works: 90% subsidy [on cost of works in patta lands]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "Item:patta lands works",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "Benefit:patta lands works: 10% [beneficiary share for patta lands]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "Item:percolation ponds",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "Item:check dams",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "Item:farm ponds",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "Item:unused wells rejuvenation",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "Item:village tanks",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "Item:ooranies",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "Group:all farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "Organisation:nabard",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "Organisation:agricultural engineering department",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "District:kanchipuram",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "District:thiruvallur",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "District:villupuram",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "District:cuddalore",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "District:vellore",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "District:salem",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "District:erode",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "District:namakkal",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "District:trichy",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "District:perambalur",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "District:karur",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "District:dindigul",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "District:theni",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "District:virudhunagar",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "District:ramanathapuram",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "District:sivagangai",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "District:thoothukudi",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "District:coimbatore",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "District:the nilgiris",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "District:the nilgiris",
+   "key": "NOT_IN"
+  },
+  {
+   "source": "Scheme:rain water harvesting and runoff management programme (including nabard assisted) (tamil nadu)",
+   "target": "District:chennai",
+   "key": "NOT_IN"
+  },
+  {
+   "source": "Benefit:community works: 100% grant [on cost of works taken up in community lands]",
+   "target": "Item:community works",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:community works: 10% [beneficiary contribution in cash for community lands]",
+   "target": "Item:community works",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:community works: 5% [beneficiary contribution in cash for sc/st in community lands]",
+   "target": "Item:community works",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:patta lands works: 90% subsidy [on cost of works in patta lands]",
+   "target": "Item:patta lands works",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:patta lands works: 10% [beneficiary share for patta lands]",
+   "target": "Item:patta lands works",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Region:tamil nadu",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Category:farm mechanization",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Officer:assistant executive engineer, aed (revenue division)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Officer:executive engineer, aed (district)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Officer:superintending engineer, aed (region)",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Officer:chief engineer, agricultural engineering department, nandanam, chennai-35, phone 2435 2686 , 2435 2622",
+   "key": "CONTACT_OFFICER"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Benefit:pumpset below 5 hp: rs.3500 or 50% of the cost of the pump set whichever is less [for sc/st farmers]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Item:pumpset below 5 hp",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Benefit:pumpset below 5 hp: rs.2500 or 25% of the cost of the pump set. whichever is less [for other farmers]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Benefit:pumpset of 5 hp & above: rs.6000 or 50% of the cost of the pump set whichever is less [for sc/st farmers]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Item:pumpset of 5 hp & above",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Benefit:pumpset of 5 hp & above: rs.5000 or 25% of the cost of the pump set. whichever is less [for other farmers]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Benefit:renewal of panel and other electrical accessories: rs.1500 or 50% of the cost of panel whichever is less [for sc/st farmers]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Item:renewal of panel and other electrical accessories",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Benefit:renewal of panel and other electrical accessories: rs.1500 or 50% of the cost of panel whichever is less [for other farmers]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Item:pumpset",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Item:electrical accessories",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Group:all farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Group:sc/st farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Group:women farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Group:women self help groups",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Eligibility:the farmers having agricultural wells with old, inefficient electrical pump sets in all the districts of tamil nadu (except chennai)",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "Organisation:agricultural engineering department",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "District:all districts",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:replacement of old pumpsets with new pumpsets (tamil nadu)",
+   "target": "District:chennai",
+   "key": "NOT_IN"
+  },
+  {
+   "source": "Benefit:pumpset below 5 hp: rs.3500 or 50% of the cost of the pump set whichever is less [for sc/st farmers]",
+   "target": "Item:pumpset below 5 hp",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:pumpset below 5 hp: rs.2500 or 25% of the cost of the pump set. whichever is less [for other farmers]",
+   "target": "Item:pumpset below 5 hp",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:pumpset of 5 hp & above: rs.6000 or 50% of the cost of the pump set whichever is less [for sc/st farmers]",
+   "target": "Item:pumpset of 5 hp & above",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:pumpset of 5 hp & above: rs.5000 or 25% of the cost of the pump set. whichever is less [for other farmers]",
+   "target": "Item:pumpset of 5 hp & above",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:renewal of panel and other electrical accessories: rs.1500 or 50% of the cost of panel whichever is less [for sc/st farmers]",
+   "target": "Item:renewal of panel and other electrical accessories",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:renewal of panel and other electrical accessories: rs.1500 or 50% of the cost of panel whichever is less [for other farmers]",
+   "target": "Item:renewal of panel and other electrical accessories",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Scheme:promoting sri (system of rice intensification) and conoweeder distribution to women groups (tamil nadu)",
+   "target": "Region:tamil nadu",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:promoting sri (system of rice intensification) and conoweeder distribution to women groups (tamil nadu)",
+   "target": "Category:farm mechanization",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:promoting sri (system of rice intensification) and conoweeder distribution to women groups (tamil nadu)",
+   "target": "Benefit:seeds and other key inputs: rs.800/- per ha [farmers of all districts adopting sri except chennai, the nilgiris and kanyakumari]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:promoting sri (system of rice intensification) and conoweeder distribution to women groups (tamil nadu)",
+   "target": "Item:seeds and other key inputs",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:promoting sri (system of rice intensification) and conoweeder distribution to women groups (tamil nadu)",
+   "target": "Benefit:conoweeder and marker: rs.2200/- per ha [farmers of all districts adopting sri except chennai, the nilgiris and kanyakumari]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:promoting sri (system of rice intensification) and conoweeder distribution to women groups (tamil nadu)",
+   "target": "Item:conoweeder and marker",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:promoting sri (system of rice intensification) and conoweeder distribution to women groups (tamil nadu)",
+   "target": "Benefit:conoweeders and marker: rs.7400/- per women group at free of cost [3000 tanwabe / shg women groups of all districts except chennai and the nilgiris]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:promoting sri (system of rice intensification) and conoweeder distribution to women groups (tamil nadu)",
+   "target": "Item:conoweeders and marker",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:promoting sri (system of rice intensification) and conoweeder distribution to women groups (tamil nadu)",
+   "target": "Item:seeds",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:promoting sri (system of rice intensification) and conoweeder distribution to women groups (tamil nadu)",
+   "target": "Item:conoweeder",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:promoting sri (system of rice intensification) and conoweeder distribution to women groups (tamil nadu)",
+   "target": "Item:marker",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:promoting sri (system of rice intensification) and conoweeder distribution to women groups (tamil nadu)",
+   "target": "Group:all farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:promoting sri (system of rice intensification) and conoweeder distribution to women groups (tamil nadu)",
+   "target": "Group:women self help groups",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:promoting sri (system of rice intensification) and conoweeder distribution to women groups (tamil nadu)",
+   "target": "Eligibility:farmers adopting sri",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:promoting sri (system of rice intensification) and conoweeder distribution to women groups (tamil nadu)",
+   "target": "Eligibility:women self help groups",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:promoting sri (system of rice intensification) and conoweeder distribution to women groups (tamil nadu)",
+   "target": "District:chennai",
+   "key": "NOT_IN"
+  },
+  {
+   "source": "Scheme:promoting sri (system of rice intensification) and conoweeder distribution to women groups (tamil nadu)",
+   "target": "District:the nilgiris",
+   "key": "NOT_IN"
+  },
+  {
+   "source": "Scheme:promoting sri (system of rice intensification) and conoweeder distribution to women groups (tamil nadu)",
+   "target": "District:kanyakumari",
+   "key": "NOT_IN"
+  },
+  {
+   "source": "Benefit:seeds and other key inputs: rs.800/- per ha [farmers of all districts adopting sri except chennai, the nilgiris and kanyakumari]",
+   "target": "Item:seeds and other key inputs",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:conoweeder and marker: rs.2200/- per ha [farmers of all districts adopting sri except chennai, the nilgiris and kanyakumari]",
+   "target": "Item:conoweeder and marker",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:conoweeders and marker: rs.7400/- per women group at free of cost [3000 tanwabe / shg women groups of all districts except chennai and the nilgiris]",
+   "target": "Item:conoweeders and marker",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Scheme:crop insurance scheme (kerala)",
+   "target": "Region:kerala",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:crop insurance scheme (kerala)",
+   "target": "Category:agriculture",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:crop insurance scheme (kerala)",
+   "target": "HowToApply:by contacting the agriculture department and local self government institutions",
+   "key": "HOW_TO_APPLY"
+  },
+  {
+   "source": "Scheme:crop insurance scheme (kerala)",
+   "target": "Item:crop insurance",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:crop insurance scheme (kerala)",
+   "target": "Group:all farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:crop insurance scheme (kerala)",
+   "target": "Group:small and marginal farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:crop insurance scheme (kerala)",
+   "target": "Eligibility:any farmer",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:crop insurance scheme (kerala)",
+   "target": "Organisation:state government",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Scheme:crop insurance scheme (kerala)",
+   "target": "Organisation:agriculture department",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (kerala)",
+   "target": "Region:kerala",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (kerala)",
+   "target": "Category:agriculture",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (kerala)",
+   "target": "HowToApply:by contacting the agriculture department, local self government institutions",
+   "key": "HOW_TO_APPLY"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (kerala)",
+   "target": "Benefit:coconut crop insurance: 25% share of premium [for coconut crop insurance scheme]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (kerala)",
+   "target": "Item:coconut crop insurance",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (kerala)",
+   "target": "Benefit:nais subsidy: 50% contribution [for farmers dealing with paddy, banana, tapioca, ginger, turmeric and pineapple]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (kerala)",
+   "target": "Item:nais subsidy",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (kerala)",
+   "target": "Group:all farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (kerala)",
+   "target": "Eligibility:a farmer dealing with the farming of paddy, banana, tapioca, ginger, turmeric and pineapple",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (kerala)",
+   "target": "Organisation:agricultural insurance corporation",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (kerala)",
+   "target": "Organisation:agriculture department",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Benefit:coconut crop insurance: 25% share of premium [for coconut crop insurance scheme]",
+   "target": "Item:coconut crop insurance",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:nais subsidy: 50% contribution [for farmers dealing with paddy, banana, tapioca, ginger, turmeric and pineapple]",
+   "target": "Item:nais subsidy",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Scheme:schemes for integrated pest management system (kerala)",
+   "target": "Region:kerala",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:schemes for integrated pest management system (kerala)",
+   "target": "Category:agriculture",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:schemes for integrated pest management system (kerala)",
+   "target": "HowToApply:by contacting the department of agriculture, and the concerned panchayat",
+   "key": "HOW_TO_APPLY"
+  },
+  {
+   "source": "Scheme:schemes for integrated pest management system (kerala)",
+   "target": "Benefit:pest surveillance system: 100% by state government [any farmer.]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:schemes for integrated pest management system (kerala)",
+   "target": "Item:pest surveillance system",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:schemes for integrated pest management system (kerala)",
+   "target": "Group:all farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:schemes for integrated pest management system (kerala)",
+   "target": "Eligibility:any farmer",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:schemes for integrated pest management system (kerala)",
+   "target": "Organisation:agriculture department",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Benefit:pest surveillance system: 100% by state government [any farmer.]",
+   "target": "Item:pest surveillance system",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Scheme:sustainable development of rice based farming system (kerala)",
+   "target": "Region:kerala",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:sustainable development of rice based farming system (kerala)",
+   "target": "Category:agriculture",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:sustainable development of rice based farming system (kerala)",
+   "target": "HowToApply:through agriculture department, local self government institutions",
+   "key": "HOW_TO_APPLY"
+  },
+  {
+   "source": "Scheme:sustainable development of rice based farming system (kerala)",
+   "target": "Item:rice farming",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:sustainable development of rice based farming system (kerala)",
+   "target": "Group:all farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:sustainable development of rice based farming system (kerala)",
+   "target": "Group:women farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:sustainable development of rice based farming system (kerala)",
+   "target": "Eligibility:any farmer engaged in cultivation of rice",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:sustainable development of rice based farming system (kerala)",
+   "target": "Organisation:state government",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Scheme:sustainable development of rice based farming system (kerala)",
+   "target": "Organisation:agriculture department",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (kerala)",
+   "target": "Region:kerala",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (kerala)",
+   "target": "Category:agriculture",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (kerala)",
+   "target": "HowToApply:through the agriculture department and local self governments",
+   "key": "HOW_TO_APPLY"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (kerala)",
+   "target": "Benefit:funding: 100% grant",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (kerala)",
+   "target": "Item:funding",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (kerala)",
+   "target": "Item:agriculture plans",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (kerala)",
+   "target": "Item:public investment",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (kerala)",
+   "target": "Item:incentives",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (kerala)",
+   "target": "Item:material",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (kerala)",
+   "target": "Item:loan",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (kerala)",
+   "target": "Item:subsidy",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (kerala)",
+   "target": "Group:all farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (kerala)",
+   "target": "Group:women farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (kerala)",
+   "target": "Group:sc/st farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (kerala)",
+   "target": "Group:women self help groups",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (kerala)",
+   "target": "Eligibility:the department of agriculture has to prepare agriculture plans based on the guidelines of the planning commission",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (kerala)",
+   "target": "Organisation:central government",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (kerala)",
+   "target": "Organisation:agriculture department",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Benefit:funding: 100% grant",
+   "target": "Item:funding",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Scheme:schemes under macro management - rice development (kerala)",
+   "target": "Region:kerala",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:schemes under macro management - rice development (kerala)",
+   "target": "Category:agriculture",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:schemes under macro management - rice development (kerala)",
+   "target": "Item:seed production programmes",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:schemes under macro management - rice development (kerala)",
+   "target": "Item:land and other infrastructure development",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:schemes under macro management - rice development (kerala)",
+   "target": "Item:assistance for purchase of hyv seed",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:schemes under macro management - rice development (kerala)",
+   "target": "Item:assistance for soil ameliorants",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:schemes under macro management - rice development (kerala)",
+   "target": "Item:plant protection in rice",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:schemes under macro management - rice development (kerala)",
+   "target": "Item:promotion of inm in rice",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:schemes under macro management - rice development (kerala)",
+   "target": "Item:assistance for seedicides",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (karnataka)",
+   "target": "Region:karnataka",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (karnataka)",
+   "target": "Category:agriculture",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (karnataka)",
+   "target": "HowToApply:contact ministry of agriculture or concerned state agriculture departments http://agricoop.nic.in/rkvy/rkvyfinal-1.pdf",
+   "key": "HOW_TO_APPLY"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (karnataka)",
+   "target": "Organisation:ministry of agriculture",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Scheme:rashtriya krishi vikas yojana (rkvy) (karnataka)",
+   "target": "Organisation:state agriculture departments",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (karnataka)",
+   "target": "Region:karnataka",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (karnataka)",
+   "target": "Category:agriculture",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (karnataka)",
+   "target": "HowToApply:the scheme can be availed by contacting the department of agriculture and cooperation or local self government institutions http://des.kar.nic.in/cis/guidelines.pdf",
+   "key": "HOW_TO_APPLY"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (karnataka)",
+   "target": "Item:insurance coverage",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (karnataka)",
+   "target": "Item:financial support",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (karnataka)",
+   "target": "Eligibility:farmers growing notified crops",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (karnataka)",
+   "target": "Organisation:department of agriculture and cooperation",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (karnataka)",
+   "target": "Organisation:local self government institutions",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Scheme:minikit programme for rice (karnataka)",
+   "target": "Region:karnataka",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:minikit programme for rice (karnataka)",
+   "target": "Category:agriculture",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:minikit programme for rice (karnataka)",
+   "target": "HowToApply:the benefits of the scheme reach the farmers through state departments of agriculture. http://agricoop.nic.in/dacdivision/crop1.htm#d2",
+   "key": "HOW_TO_APPLY"
+  },
+  {
+   "source": "Scheme:minikit programme for rice (karnataka)",
+   "target": "Item:hybrid varieties",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:minikit programme for rice (karnataka)",
+   "target": "Item:high yielding varieties",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:minikit programme for rice (karnataka)",
+   "target": "Organisation:state departments of agriculture",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Scheme:promotion of integrated pest management (karnataka)",
+   "target": "Region:karnataka",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:promotion of integrated pest management (karnataka)",
+   "target": "Category:agriculture",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:promotion of integrated pest management (karnataka)",
+   "target": "HowToApply:persons to be contacted the plant protection adviser directorate of plant protection, quarantine & storage, govt. of the india, n.h. iv, faridabd-121001 (haryana), fax no. 0129-5412125, ph. no. 01295413985 01295413985 http://agricoop.nic.in/dacdivisi n/pp1.htm",
+   "key": "HOW_TO_APPLY"
+  },
+  {
+   "source": "Scheme:promotion of integrated pest management (karnataka)",
+   "target": "Item:integrated pest management",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:promotion of integrated pest management (karnataka)",
+   "target": "Item:bio pesticides",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:promotion of integrated pest management (karnataka)",
+   "target": "Item:training",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:promotion of integrated pest management (karnataka)",
+   "target": "Organisation:directorate of plant protection, quarantine & storage, govt. of india",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Scheme:promotion of integrated pest management (karnataka)",
+   "target": "District:21 states",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:promotion of integrated pest management (karnataka)",
+   "target": "District:one union territory",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Scheme:gramin bhandaran yojna (karnataka)",
+   "target": "Region:karnataka",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:gramin bhandaran yojna (karnataka)",
+   "target": "Category:agriculture",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:gramin bhandaran yojna (karnataka)",
+   "target": "HowToApply:this scheme can be availed by a group of financial institutions/banks listed under the scheme. http://agmarknet.nic.in/amrscheme/rural head.htm",
+   "key": "HOW_TO_APPLY"
+  },
+  {
+   "source": "Scheme:gramin bhandaran yojna (karnataka)",
+   "target": "Item:storage capacity",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:gramin bhandaran yojna (karnataka)",
+   "target": "Item:pledge financing",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:gramin bhandaran yojna (karnataka)",
+   "target": "Item:marketing credit",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:gramin bhandaran yojna (karnataka)",
+   "target": "Organisation:financial institutions",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Scheme:gramin bhandaran yojna (karnataka)",
+   "target": "Organisation:banks",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Scheme:pledge loan scheme (karnataka)",
+   "target": "Region:karnataka",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:pledge loan scheme (karnataka)",
+   "target": "Category:agriculture",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:pledge loan scheme (karnataka)",
+   "target": "HowToApply:http://maratavahini.kar.nic.in/apmc_eng/e_schemes.htm",
+   "key": "HOW_TO_APPLY"
+  },
+  {
+   "source": "Scheme:pledge loan scheme (karnataka)",
+   "target": "Benefit:loan: rs. 50,000-00 or 60% of the value of the agricultural produce",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:pledge loan scheme (karnataka)",
+   "target": "Item:loan",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:pledge loan scheme (karnataka)",
+   "target": "Benefit:interest free period: 30 days",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:pledge loan scheme (karnataka)",
+   "target": "Item:interest free period",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:pledge loan scheme (karnataka)",
+   "target": "Benefit:interest rate: 8% for the next two months",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:pledge loan scheme (karnataka)",
+   "target": "Item:interest rate",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:pledge loan scheme (karnataka)",
+   "target": "Benefit:interest rate: 12.5% for the next two months",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:pledge loan scheme (karnataka)",
+   "target": "Item:interest rates",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:pledge loan scheme (karnataka)",
+   "target": "Eligibility:farmers can pledge their agricultural produce for loans",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:pledge loan scheme (karnataka)",
+   "target": "District:132 markets of the state",
+   "key": "OPERATES_IN"
+  },
+  {
+   "source": "Benefit:loan: rs. 50,000-00 or 60% of the value of the agricultural produce",
+   "target": "Item:loan",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:interest free period: 30 days",
+   "target": "Item:interest free period",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:interest rate: 8% for the next two months",
+   "target": "Item:interest rate",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:interest rate: 12.5% for the next two months",
+   "target": "Item:interest rate",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Scheme:institutional credit facilities (central)",
+   "target": "Region:central",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:institutional credit facilities (central)",
+   "target": "Category:agriculture",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:institutional credit facilities (central)",
+   "target": "Benefit:kisan credit card: rs. 3000/- [all agriculture clients having good track record for the last two years.]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:institutional credit facilities (central)",
+   "target": "Item:kisan credit card",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:institutional credit facilities (central)",
+   "target": "Benefit:personal insurance against death: rs. 50,000 [all categories of farmers.]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:institutional credit facilities (central)",
+   "target": "Item:personal insurance against death",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:institutional credit facilities (central)",
+   "target": "Benefit:personal insurance against permanent disability: rs. 25,000 [all categories of farmers.]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:institutional credit facilities (central)",
+   "target": "Item:personal insurance against permanent disability",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:institutional credit facilities (central)",
+   "target": "Item:crop loan",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:institutional credit facilities (central)",
+   "target": "Item:produce marketing loan",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:institutional credit facilities (central)",
+   "target": "Item:agricultural term loan",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:institutional credit facilities (central)",
+   "target": "Group:all farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:institutional credit facilities (central)",
+   "target": "Group:small and marginal farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:institutional credit facilities (central)",
+   "target": "Eligibility:all categories of farmers are eligible for crop loan",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:institutional credit facilities (central)",
+   "target": "Eligibility:all categories of farmers are eligible for produce marketing loan",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:institutional credit facilities (central)",
+   "target": "Eligibility:all agriculture clients having good track record for the last two years are eligible for kisan credit card scheme",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:institutional credit facilities (central)",
+   "target": "Eligibility:all categories of farmers (small/medium and agricultural labourers) are eligible for agricultural term loan",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:institutional credit facilities (central)",
+   "target": "Organisation:co-operatives",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Scheme:institutional credit facilities (central)",
+   "target": "Organisation:commercial banks",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Scheme:institutional credit facilities (central)",
+   "target": "Organisation:regional rural banks",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Benefit:kisan credit card: rs. 3000/- [all agriculture clients having good track record for the last two years.]",
+   "target": "Item:kisan credit card",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:personal insurance against death: rs. 50,000 [all categories of farmers.]",
+   "target": "Item:personal insurance against death",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:personal insurance against permanent disability: rs. 25,000 [all categories of farmers.]",
+   "target": "Item:personal insurance against permanent disability",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Scheme:integrated cereal development programme (icdp) - rice (central)",
+   "target": "Region:central",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:integrated cereal development programme (icdp) - rice (central)",
+   "target": "Category:agriculture",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:integrated cereal development programme (icdp) - rice (central)",
+   "target": "HowToApply:selection of beneficiaries to be done through recommendation of district agriculture officer",
+   "key": "HOW_TO_APPLY"
+  },
+  {
+   "source": "Scheme:integrated cereal development programme (icdp) - rice (central)",
+   "target": "Benefit:subsidy: 25% of the cost or the present subsidy level approved under the schemes, whichever is lower [per farmer or per activity]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:integrated cereal development programme (icdp) - rice (central)",
+   "target": "Item:subsidy",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:integrated cereal development programme (icdp) - rice (central)",
+   "target": "Item:field demonstration",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:integrated cereal development programme (icdp) - rice (central)",
+   "target": "Item:farmers field school",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:integrated cereal development programme (icdp) - rice (central)",
+   "target": "Item:ipm demonstration",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:integrated cereal development programme (icdp) - rice (central)",
+   "target": "Item:seed distribution",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:integrated cereal development programme (icdp) - rice (central)",
+   "target": "Item:farmers training",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:integrated cereal development programme (icdp) - rice (central)",
+   "target": "Item:sprayer p.p. equipment",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:integrated cereal development programme (icdp) - rice (central)",
+   "target": "Item:hand tool",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:integrated cereal development programme (icdp) - rice (central)",
+   "target": "Item:farm implements",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:integrated cereal development programme (icdp) - rice (central)",
+   "target": "Item:power tiller",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:integrated cereal development programme (icdp) - rice (central)",
+   "target": "Group:all farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:integrated cereal development programme (icdp) - rice (central)",
+   "target": "Eligibility:all categories of farmers",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:integrated cereal development programme (icdp) - rice (central)",
+   "target": "Organisation:central government",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Benefit:subsidy: 25% of the cost or the present subsidy level approved under the schemes, whichever is lower [per farmer or per activity]",
+   "target": "Item:subsidy",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Scheme:minikit programme for rice (central)",
+   "target": "Region:central",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:minikit programme for rice (central)",
+   "target": "Category:agriculture",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:minikit programme for rice (central)",
+   "target": "HowToApply:the benefits of the scheme reach the farmers through state departments of agriculture",
+   "key": "HOW_TO_APPLY"
+  },
+  {
+   "source": "Scheme:minikit programme for rice (central)",
+   "target": "Item:hybrid seeds",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:minikit programme for rice (central)",
+   "target": "Item:high yielding varieties",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:minikit programme for rice (central)",
+   "target": "Group:all farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:minikit programme for rice (central)",
+   "target": "Eligibility:all states are eligible to avail this scheme",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:minikit programme for rice (central)",
+   "target": "Organisation:department of agriculture & cooperation",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Scheme:minimum support price scheme (msp) (central)",
+   "target": "Region:central",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:minimum support price scheme (msp) (central)",
+   "target": "Category:agriculture",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:minimum support price scheme (msp) (central)",
+   "target": "Benefit:paddy (common): 1000",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:minimum support price scheme (msp) (central)",
+   "target": "Item:paddy (common)",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:minimum support price scheme (msp) (central)",
+   "target": "Benefit:paddy (grade 'a'): 1030",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:minimum support price scheme (msp) (central)",
+   "target": "Item:paddy (grade 'a')",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:minimum support price scheme (msp) (central)",
+   "target": "Item:paddy",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:minimum support price scheme (msp) (central)",
+   "target": "Organisation:national agricultural co-operative marketing federation - nafed",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Benefit:paddy (common): 1000",
+   "target": "Item:paddy (common)",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Benefit:paddy (grade 'a'): 1030",
+   "target": "Item:paddy (grade 'a')",
+   "key": "FOR_ITEM"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (central)",
+   "target": "Region:central",
+   "key": "IN_REGION"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (central)",
+   "target": "Category:agriculture",
+   "key": "HAS_CATEGORY"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (central)",
+   "target": "Benefit:insurance coverage: 50 percent [small and marginal farmers]",
+   "key": "GIVES_BENEFIT"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (central)",
+   "target": "Item:insurance coverage",
+   "key": "COVERS_ITEM"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (central)",
+   "target": "Group:all farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (central)",
+   "target": "Group:small and marginal farmers",
+   "key": "FOR_GROUP"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (central)",
+   "target": "Eligibility:available to all farmers loanee and non-loanee both irrespective of the size of their holding",
+   "key": "HAS_ELIGIBILITY"
+  },
+  {
+   "source": "Scheme:national agricultural insurance scheme (nais) (central)",
+   "target": "Organisation:general insurance corporation of india (gic)",
+   "key": "RUN_BY"
+  },
+  {
+   "source": "Benefit:insurance coverage: 50 percent [small and marginal farmers]",
+   "target": "Item:insurance coverage",
+   "key": "FOR_ITEM"
+  }
+ ]
+}
